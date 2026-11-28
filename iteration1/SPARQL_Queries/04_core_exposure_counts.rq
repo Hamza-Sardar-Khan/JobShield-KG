@@ -1,0 +1,14 @@
+# AI overlap ratio using only sampled core tasks (aggregation with IF).
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX res: <https://jobshield.example.org/resource/>
+PREFIX occ: <https://jobshield.example.org/resource/occupation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?occupation (COUNT(DISTINCT ?task) AS ?sampledCoreTasks)
+ (SUM(IF(?flag = true, 1, 0)) AS ?overlappingCoreTasks)
+ (ROUND(100 * SUM(IF(?flag = true, 1, 0)) / COUNT(DISTINCT ?task)) AS ?percentExposure)
+WHERE {
+ ?occ a js:Occupation ; rdfs:label ?occupation ; js:hasCoreTask ?task .
+ ?task js:hasCapability ?capability .
+ ?capability js:aiOverlap ?flag .
+} GROUP BY ?occ ?occupation ORDER BY DESC(?percentExposure)

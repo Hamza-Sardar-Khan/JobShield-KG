@@ -1,0 +1,10 @@
+# Infer taskOfOccupation via owl:inverseOf (requires GraphDB rules or derived triples file).
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX res: <https://jobshield.example.org/resource/>
+PREFIX occ: <https://jobshield.example.org/resource/occupation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?taskLabel ?occupation WHERE {
+ ?task js:taskOfOccupation ?occ ; rdfs:label ?taskLabel .
+ ?occ rdfs:label ?occupation .
+} ORDER BY ?occupation ?taskLabel LIMIT 20

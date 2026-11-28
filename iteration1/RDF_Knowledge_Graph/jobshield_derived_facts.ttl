@@ -1,0 +1,452 @@
+@prefix js: <https://jobshield.example.org/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://jobshield.example.org/resource/skill/accounting-software> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/skill/active-learning> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/skill/complex-problem-solving> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/skill/instructional-design> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/skill/learning-strategies> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/skill/regulatory-knowledge> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> .
+
+<https://jobshield.example.org/resource/skill/sql> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/skill/systems-analysis> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-1232.00>,
+        <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/task/13-1071.00/04> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> .
+
+<https://jobshield.example.org/resource/task/13-1071.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> .
+
+<https://jobshield.example.org/resource/task/13-1071.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> .
+
+<https://jobshield.example.org/resource/task/13-1151.00/04> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/task/13-1151.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/task/13-1151.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/task/13-1161.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1161.00> .
+
+<https://jobshield.example.org/resource/task/13-1161.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1161.00> .
+
+<https://jobshield.example.org/resource/task/15-1232.00/04> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/task/15-1232.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/task/15-1232.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/task/15-1252.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/task/15-1252.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/task/15-2051.01/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/task/15-2051.01/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/task/27-3042.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/task/27-3042.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/task/43-3031.00/04> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/task/43-3031.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/task/43-3031.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/task/43-4051.00/03> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/task/43-4051.00/04> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/task/43-4051.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/task/43-4051.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/task/43-6014.00/04> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/task/43-6014.00/05> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/task/43-6014.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/task/43-9021.00/06> js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/documentation-tools> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/skill/hardware-maintenance> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/skill/mathematics> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-2051.01>,
+        <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/skill/monitoring> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1151.00>,
+        <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/service-orientation> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-1232.00>,
+        <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/skill/software-testing> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/skill/time-management> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/43-4051.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00>,
+        <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/troubleshooting> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/task/13-1071.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> .
+
+<https://jobshield.example.org/resource/task/13-1071.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> .
+
+<https://jobshield.example.org/resource/task/13-1071.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> .
+
+<https://jobshield.example.org/resource/task/13-1151.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/task/13-1151.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/task/13-1151.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> .
+
+<https://jobshield.example.org/resource/task/13-1161.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1161.00> .
+
+<https://jobshield.example.org/resource/task/13-1161.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1161.00> .
+
+<https://jobshield.example.org/resource/task/13-1161.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1161.00> .
+
+<https://jobshield.example.org/resource/task/13-1161.00/04> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/13-1161.00> .
+
+<https://jobshield.example.org/resource/task/15-1232.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/task/15-1232.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/task/15-1232.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1232.00> .
+
+<https://jobshield.example.org/resource/task/15-1252.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/task/15-1252.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/task/15-1252.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/task/15-1252.00/04> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> .
+
+<https://jobshield.example.org/resource/task/15-2051.01/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/task/15-2051.01/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/task/15-2051.01/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/task/15-2051.01/04> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/task/27-3042.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/task/27-3042.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/task/27-3042.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/task/27-3042.00/04> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/task/43-3031.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/task/43-3031.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/task/43-3031.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-3031.00> .
+
+<https://jobshield.example.org/resource/task/43-4051.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/task/43-4051.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/task/43-6014.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/task/43-6014.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/task/43-6014.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/task/43-9021.00/01> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/task/43-9021.00/02> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/task/43-9021.00/03> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/task/43-9021.00/04> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/task/43-9021.00/05> a js:Task ;
+    js:taskOfOccupation <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/data-accuracy> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/43-3031.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00>,
+        <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/data-analysis> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/skill/data-visualization> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-2051.01>,
+        <https://jobshield.example.org/resource/occupation/27-3042.00> .
+
+<https://jobshield.example.org/resource/skill/programming> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/15-1252.00>,
+        <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/skill/records-management> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1071.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/skill/statistical-reasoning> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-2051.01> .
+
+<https://jobshield.example.org/resource/skill/spreadsheet-use> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/43-3031.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00>,
+        <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/speaking> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1071.00>,
+        <https://jobshield.example.org/resource/occupation/13-1151.00>,
+        <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-1232.00>,
+        <https://jobshield.example.org/resource/occupation/27-3042.00>,
+        <https://jobshield.example.org/resource/occupation/43-4051.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00> .
+
+<https://jobshield.example.org/resource/skill/writing> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1071.00>,
+        <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-1252.00>,
+        <https://jobshield.example.org/resource/occupation/27-3042.00>,
+        <https://jobshield.example.org/resource/occupation/43-3031.00>,
+        <https://jobshield.example.org/resource/occupation/43-4051.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00>,
+        <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/active-listening> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1071.00>,
+        <https://jobshield.example.org/resource/occupation/13-1151.00>,
+        <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-1232.00>,
+        <https://jobshield.example.org/resource/occupation/15-1252.00>,
+        <https://jobshield.example.org/resource/occupation/15-2051.01>,
+        <https://jobshield.example.org/resource/occupation/27-3042.00>,
+        <https://jobshield.example.org/resource/occupation/43-3031.00>,
+        <https://jobshield.example.org/resource/occupation/43-4051.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00>,
+        <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/skill/critical-thinking> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1071.00>,
+        <https://jobshield.example.org/resource/occupation/13-1151.00>,
+        <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-1232.00>,
+        <https://jobshield.example.org/resource/occupation/15-1252.00>,
+        <https://jobshield.example.org/resource/occupation/15-2051.01>,
+        <https://jobshield.example.org/resource/occupation/27-3042.00>,
+        <https://jobshield.example.org/resource/occupation/43-3031.00>,
+        <https://jobshield.example.org/resource/occupation/43-4051.00> .
+
+<https://jobshield.example.org/resource/skill/reading-comprehension> a js:Skill ;
+    js:neededByOccupation <https://jobshield.example.org/resource/occupation/13-1071.00>,
+        <https://jobshield.example.org/resource/occupation/13-1151.00>,
+        <https://jobshield.example.org/resource/occupation/13-1161.00>,
+        <https://jobshield.example.org/resource/occupation/15-1232.00>,
+        <https://jobshield.example.org/resource/occupation/15-1252.00>,
+        <https://jobshield.example.org/resource/occupation/15-2051.01>,
+        <https://jobshield.example.org/resource/occupation/27-3042.00>,
+        <https://jobshield.example.org/resource/occupation/43-3031.00>,
+        <https://jobshield.example.org/resource/occupation/43-4051.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00>,
+        <https://jobshield.example.org/resource/occupation/43-9021.00> .
+
+<https://jobshield.example.org/resource/occupation/13-1071.00> js:exposureShare 0.0 ;
+    js:hasTask <https://jobshield.example.org/resource/task/13-1071.00/01>,
+        <https://jobshield.example.org/resource/task/13-1071.00/02>,
+        <https://jobshield.example.org/resource/task/13-1071.00/03> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/records-management>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/writing> .
+
+<https://jobshield.example.org/resource/occupation/27-3042.00> a js:ExposedOccupation,
+        js:HighExposureOccupation ;
+    js:exposureShare 0.75 ;
+    js:hasTask <https://jobshield.example.org/resource/task/27-3042.00/01>,
+        <https://jobshield.example.org/resource/task/27-3042.00/02>,
+        <https://jobshield.example.org/resource/task/27-3042.00/03>,
+        <https://jobshield.example.org/resource/task/27-3042.00/04> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/documentation-tools>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/writing> .
+
+<https://jobshield.example.org/resource/occupation/43-4051.00> a js:ExposedOccupation ;
+    js:exposureShare 0.5 ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-4051.00/01>,
+        <https://jobshield.example.org/resource/task/43-4051.00/02> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/service-orientation>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/writing> .
+
+<https://jobshield.example.org/resource/occupation/43-9021.00> a js:ExposedOccupation,
+        js:HighExposureOccupation ;
+    js:exposureShare 0.8 ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-9021.00/01>,
+        <https://jobshield.example.org/resource/task/43-9021.00/02>,
+        <https://jobshield.example.org/resource/task/43-9021.00/03>,
+        <https://jobshield.example.org/resource/task/43-9021.00/04>,
+        <https://jobshield.example.org/resource/task/43-9021.00/05> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/monitoring>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use>,
+        <https://jobshield.example.org/resource/skill/writing> .
+
+<https://jobshield.example.org/resource/occupation/13-1151.00> a js:ExposedOccupation ;
+    js:exposureShare 0.333333 ;
+    js:hasTask <https://jobshield.example.org/resource/task/13-1151.00/01>,
+        <https://jobshield.example.org/resource/task/13-1151.00/02>,
+        <https://jobshield.example.org/resource/task/13-1151.00/03> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/speaking> .
+
+<https://jobshield.example.org/resource/occupation/13-1161.00> a js:ExposedOccupation,
+        js:HighExposureOccupation ;
+    js:exposureShare 0.75 ;
+    js:hasTask <https://jobshield.example.org/resource/task/13-1161.00/01>,
+        <https://jobshield.example.org/resource/task/13-1161.00/02>,
+        <https://jobshield.example.org/resource/task/13-1161.00/03>,
+        <https://jobshield.example.org/resource/task/13-1161.00/04> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/data-visualization>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/statistical-reasoning>,
+        <https://jobshield.example.org/resource/skill/writing> .
+
+<https://jobshield.example.org/resource/occupation/15-1232.00> js:exposureShare 0.0 ;
+    js:hasTask <https://jobshield.example.org/resource/task/15-1232.00/01>,
+        <https://jobshield.example.org/resource/task/15-1232.00/02>,
+        <https://jobshield.example.org/resource/task/15-1232.00/03> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/hardware-maintenance>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/troubleshooting> .
+
+<https://jobshield.example.org/resource/occupation/15-1252.00> a js:ExposedOccupation ;
+    js:exposureShare 0.5 ;
+    js:hasTask <https://jobshield.example.org/resource/task/15-1252.00/01>,
+        <https://jobshield.example.org/resource/task/15-1252.00/02>,
+        <https://jobshield.example.org/resource/task/15-1252.00/03>,
+        <https://jobshield.example.org/resource/task/15-1252.00/04> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/programming>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/software-testing>,
+        <https://jobshield.example.org/resource/skill/writing> .
+
+<https://jobshield.example.org/resource/occupation/43-3031.00> a js:ExposedOccupation,
+        js:HighExposureOccupation ;
+    js:exposureShare 0.666667 ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-3031.00/01>,
+        <https://jobshield.example.org/resource/task/43-3031.00/02>,
+        <https://jobshield.example.org/resource/task/43-3031.00/03> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/mathematics>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use> .
+
+<https://jobshield.example.org/resource/occupation/43-6014.00> a js:ExposedOccupation ;
+    js:exposureShare 0.333333 ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-6014.00/01>,
+        <https://jobshield.example.org/resource/task/43-6014.00/02>,
+        <https://jobshield.example.org/resource/task/43-6014.00/03> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/records-management>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use>,
+        <https://jobshield.example.org/resource/skill/time-management>,
+        <https://jobshield.example.org/resource/skill/writing> .
+
+<https://jobshield.example.org/resource/occupation/15-2051.01> a js:ExposedOccupation ;
+    js:exposureShare 0.5 ;
+    js:hasTask <https://jobshield.example.org/resource/task/15-2051.01/01>,
+        <https://jobshield.example.org/resource/task/15-2051.01/02>,
+        <https://jobshield.example.org/resource/task/15-2051.01/03>,
+        <https://jobshield.example.org/resource/task/15-2051.01/04> ;
+    js:hasTaskSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/data-visualization>,
+        <https://jobshield.example.org/resource/skill/programming>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/statistical-reasoning> .
+

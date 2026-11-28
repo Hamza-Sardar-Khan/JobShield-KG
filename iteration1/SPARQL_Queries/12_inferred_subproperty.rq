@@ -1,0 +1,10 @@
+# Inferred hasTask from hasCoreTask using RDFS subPropertyOf.
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX res: <https://jobshield.example.org/resource/>
+PREFIX occ: <https://jobshield.example.org/resource/occupation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?task WHERE {
+ occ:43-9021.00 js:hasTask ?t .
+ ?t rdfs:label ?task .
+} ORDER BY ?task

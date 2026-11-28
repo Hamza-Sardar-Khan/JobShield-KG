@@ -1,0 +1,13 @@
+capability,ai_overlap,rubric,source_type
+Data Validation,true,Checking machine-readable entries for discrepancies can be partially AI-assisted,PROJECT_CURATED_HEURISTIC
+Data Processing,true,Structured digital data handling can be partially AI-assisted,PROJECT_CURATED_HEURISTIC
+Data Extraction,true,Extracting structured fields from documents can be partially AI-assisted,PROJECT_CURATED_HEURISTIC
+Records Management,true,Updating or retrieving electronic records can be partly automated; physical records may not,PROJECT_CURATED_HEURISTIC
+Data Classification,true,Categorizing textual or digital records can be partly AI-assisted,PROJECT_CURATED_HEURISTIC
+Text Generation,true,Drafting and editing routine texts can be AI-assisted,PROJECT_CURATED_HEURISTIC
+Report Generation,true,Draft reports can be produced with AI; human verification remains necessary,PROJECT_CURATED_HEURISTIC
+Data Analysis,true,Selected computational analysis can be AI-assisted,PROJECT_CURATED_HEURISTIC
+Software Development,true,Selected coding and tests can be AI-assisted; not all engineering judgement,PROJECT_CURATED_HEURISTIC
+Human Judgement,false,"Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable",PROJECT_CURATED_HEURISTIC
+Human Coordination,false,"Live interpersonal care, negotiation, or facilitation is not treated as directly automatable",PROJECT_CURATED_HEURISTIC
+Physical Handling,false,Physical manipulation of equipment or materials is not treated as generative-AI automatable,PROJECT_CURATED_HEURISTIC

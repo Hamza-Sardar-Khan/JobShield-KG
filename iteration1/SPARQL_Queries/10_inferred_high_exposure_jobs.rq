@@ -1,0 +1,10 @@
+# Occupations classified using >60% curated sampled-core-task overlap (derived facts file).
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX res: <https://jobshield.example.org/resource/>
+PREFIX occ: <https://jobshield.example.org/resource/occupation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?occupation ?exposureShare WHERE {
+ ?occ a js:HighExposureOccupation ; rdfs:label ?occupation ; js:exposureShare ?exposureShare .
+ FILTER(?exposureShare > 0.60)
+} ORDER BY DESC(?exposureShare) ?occupation

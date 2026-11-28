@@ -1,0 +1,40 @@
+taskLabel,skillLabel,otherOccupation
+Select materials needed to complete work assignments.,Active Listening,"Bookkeeping, Accounting, and Auditing Clerks"
+Select materials needed to complete work assignments.,Active Listening,Business Intelligence Analysts
+Select materials needed to complete work assignments.,Active Listening,Computer User Support Specialists
+Select materials needed to complete work assignments.,Active Listening,Customer Service Representatives
+Select materials needed to complete work assignments.,Active Listening,Human Resources Specialists
+Select materials needed to complete work assignments.,Active Listening,Market Research Analysts and Marketing Specialists
+Select materials needed to complete work assignments.,Active Listening,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+Select materials needed to complete work assignments.,Active Listening,Software Developers
+Select materials needed to complete work assignments.,Active Listening,Technical Writers
+Select materials needed to complete work assignments.,Active Listening,Training and Development Specialists
+"Compare data with source documents, or re-enter data in verification format to detect errors.",Data Accuracy,"Bookkeeping, Accounting, and Auditing Clerks"
+Store completed documents in appropriate locations.,Data Accuracy,"Bookkeeping, Accounting, and Auditing Clerks"
+"Locate and correct data entry errors, or report them to supervisors.",Data Accuracy,"Bookkeeping, Accounting, and Auditing Clerks"
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Data Accuracy,"Bookkeeping, Accounting, and Auditing Clerks"
+"Compare data with source documents, or re-enter data in verification format to detect errors.",Data Accuracy,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+Store completed documents in appropriate locations.,Data Accuracy,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+"Locate and correct data entry errors, or report them to supervisors.",Data Accuracy,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Data Accuracy,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+"Compare data with source documents, or re-enter data in verification format to detect errors.",Monitoring,Training and Development Specialists
+"Locate and correct data entry errors, or report them to supervisors.",Monitoring,Training and Development Specialists
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,"Bookkeeping, Accounting, and Auditing Clerks"
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Business Intelligence Analysts
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Computer User Support Specialists
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Customer Service Representatives
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Human Resources Specialists
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Market Research Analysts and Marketing Specialists
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Software Developers
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Technical Writers
+"Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.",Reading Comprehension,Training and Development Specialists
+"Compile, sort, and verify the accuracy of data before it is entered.",Spreadsheet Use,"Bookkeeping, Accounting, and Auditing Clerks"
+"Compile, sort, and verify the accuracy of data before it is entered.",Spreadsheet Use,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+Store completed documents in appropriate locations.,Writing,"Bookkeeping, Accounting, and Auditing Clerks"
+Store completed documents in appropriate locations.,Writing,Customer Service Representatives
+Store completed documents in appropriate locations.,Writing,Human Resources Specialists
+Store completed documents in appropriate locations.,Writing,Market Research Analysts and Marketing Specialists
+Store completed documents in appropriate locations.,Writing,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+Store completed documents in appropriate locations.,Writing,Software Developers
+Store completed documents in appropriate locations.,Writing,Technical Writers

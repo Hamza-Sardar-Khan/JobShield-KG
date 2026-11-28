@@ -1,0 +1,233 @@
+@prefix js: <https://jobshield.example.org/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix res: <https://jobshield.example.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+js:EssentialSkill a owl:Class ;
+    rdfs:label "EssentialSkill"@en ;
+    rdfs:comment "General-purpose essential skill"@en ;
+    rdfs:subClassOf js:Skill .
+
+js:HighExposureOccupation a owl:Class ;
+    rdfs:label "HighExposureOccupation"@en ;
+    rdfs:comment "Occupation with curated AI-overlap share greater than 0.60 over sampled core tasks"@en ;
+    rdfs:subClassOf js:ExposedOccupation .
+
+js:TechnicalSkill a owl:Class ;
+    rdfs:label "TechnicalSkill"@en ;
+    rdfs:comment "Domain-specific technical skill"@en ;
+    rdfs:subClassOf js:Skill .
+
+js:TransferableSkill a owl:Class ;
+    rdfs:label "TransferableSkill"@en ;
+    rdfs:comment "Skill potentially transferable across roles"@en ;
+    rdfs:subClassOf js:Skill .
+
+js:WorkContext a owl:Class ;
+    rdfs:label "WorkContext"@en ;
+    rdfs:comment "Additional occupational context"@en .
+
+js:aiOverlap a owl:DatatypeProperty ;
+    rdfs:label "aiOverlap"@en ;
+    rdfs:comment "Whether capability is AI-assisted under a classroom rubric"@en ;
+    rdfs:domain js:AICapability ;
+    rdfs:range xsd:boolean .
+
+js:assessedCapability a owl:ObjectProperty ;
+    rdfs:label "assessedCapability"@en ;
+    rdfs:comment "Exposure assessment refers to AI capability"@en ;
+    rdfs:domain js:ExposureAssessment ;
+    rdfs:range js:AICapability .
+
+js:assessmentBasis a owl:DatatypeProperty ;
+    rdfs:label "assessmentBasis"@en ;
+    rdfs:comment "Text explaining the project-curated decision"@en ;
+    rdfs:domain js:ExposureAssessment ;
+    rdfs:range xsd:string .
+
+js:coreInSample a owl:DatatypeProperty ;
+    rdfs:label "coreInSample"@en ;
+    rdfs:comment "Whether sampled task is treated as core in the demonstrator"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range xsd:boolean .
+
+js:dataProvenance a owl:DatatypeProperty ;
+    rdfs:label "dataProvenance"@en ;
+    rdfs:comment "Source type and annotation provenance"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range xsd:string .
+
+js:evidencedBy a owl:ObjectProperty ;
+    rdfs:label "evidencedBy"@en ;
+    rdfs:comment "A resource can be traced to an evidence source"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:EvidenceSource .
+
+js:exposureShare a owl:DatatypeProperty ;
+    rdfs:label "exposureShare"@en ;
+    rdfs:comment "Computed fraction of curated core tasks with AI overlap"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range xsd:decimal .
+
+js:fromOccupation a owl:ObjectProperty ;
+    rdfs:label "fromOccupation"@en ;
+    rdfs:comment "Transition route begins at occupation"@en ;
+    rdfs:domain js:TransitionRoute ;
+    rdfs:range js:Occupation .
+
+js:gapCount a owl:DatatypeProperty ;
+    rdfs:label "gapCount"@en ;
+    rdfs:comment "Number of missing target skills under the simplified model"@en ;
+    rdfs:domain js:TransitionRoute ;
+    rdfs:range xsd:integer .
+
+js:hasAssessment a owl:ObjectProperty ;
+    rdfs:label "hasAssessment"@en ;
+    rdfs:comment "Task has a curated exposure assessment"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:ExposureAssessment .
+
+js:hasCapability a owl:ObjectProperty ;
+    rdfs:label "hasCapability"@en ;
+    rdfs:comment "Task overlaps a project-defined capability category"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:AICapability .
+
+js:hasCoreTask a owl:ObjectProperty ;
+    rdfs:label "hasCoreTask"@en ;
+    rdfs:comment "Occupation has a task marked core in selected extract"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:CoreTask ;
+    rdfs:subPropertyOf js:hasTask .
+
+js:hasSkillCategory a owl:ObjectProperty ;
+    rdfs:label "hasSkillCategory"@en ;
+    rdfs:comment "Skill belongs to grouping"@en ;
+    rdfs:domain js:Skill ;
+    rdfs:range js:SkillCategory .
+
+js:hasTaskSkill a owl:ObjectProperty ;
+    rdfs:label "hasTaskSkill"@en ;
+    rdfs:comment "Inferred occupation skill through a task-skill link"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Skill ;
+    owl:propertyChainAxiom res:property-chain-has-task-skill .
+
+js:inFamily a owl:ObjectProperty ;
+    rdfs:label "inFamily"@en ;
+    rdfs:comment "Occupation belongs to a broad SOC family"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:OccupationFamily .
+
+js:relatedOccupation a owl:ObjectProperty ;
+    rdfs:label "relatedOccupation"@en ;
+    rdfs:comment "Project-curated plausible transition to related occupation"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Occupation .
+
+js:requiresSkill a owl:ObjectProperty ;
+    rdfs:label "requiresSkill"@en ;
+    rdfs:comment "Occupation requires a skill (curated demonstration mapping)"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Skill ;
+    owl:inverseOf js:neededByOccupation .
+
+js:socCode a owl:DatatypeProperty ;
+    rdfs:label "socCode"@en ;
+    rdfs:comment "O*NET SOC occupation code"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range xsd:string .
+
+js:taskOrder a owl:DatatypeProperty ;
+    rdfs:label "taskOrder"@en ;
+    rdfs:comment "Order in sample"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range xsd:integer .
+
+js:toOccupation a owl:ObjectProperty ;
+    rdfs:label "toOccupation"@en ;
+    rdfs:comment "Transition route ends at occupation"@en ;
+    rdfs:domain js:TransitionRoute ;
+    rdfs:range js:Occupation .
+
+js:CoreTask a owl:Class ;
+    rdfs:label "CoreTask"@en ;
+    rdfs:comment "Task explicitly marked as core in this curated extract"@en ;
+    rdfs:subClassOf js:Task,
+        res:core-task-skill-restriction .
+
+js:EvidenceSource a owl:Class ;
+    rdfs:label "EvidenceSource"@en ;
+    rdfs:comment "Traceable original page or dataset for an explicit item"@en .
+
+js:ExposedOccupation a owl:Class ;
+    rdfs:label "ExposedOccupation"@en ;
+    rdfs:comment "Occupation with at least one selected core task overlapping an AI capability"@en ;
+    rdfs:subClassOf js:Occupation .
+
+js:OccupationFamily a owl:Class ;
+    rdfs:label "OccupationFamily"@en ;
+    rdfs:comment "Occupational family aligned to leading SOC code"@en .
+
+js:SkillCategory a owl:Class ;
+    rdfs:label "SkillCategory"@en ;
+    rdfs:comment "Grouping of related skills"@en .
+
+js:neededByOccupation a owl:ObjectProperty ;
+    rdfs:label "neededByOccupation"@en ;
+    rdfs:comment "Inverse relationship from skill to an occupation"@en ;
+    rdfs:domain js:Skill ;
+    rdfs:range js:Occupation .
+
+js:taskOfOccupation a owl:ObjectProperty ;
+    rdfs:label "taskOfOccupation"@en ;
+    rdfs:comment "Task belongs to an occupation"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:Occupation .
+
+res:core-task-skill-restriction a owl:Restriction ;
+    owl:onProperty js:taskNeedsSkill ;
+    owl:someValuesFrom js:Skill .
+
+res:property-chain-has-task-skill rdf:first js:hasTask ;
+    rdf:rest ( js:taskNeedsSkill ) .
+
+js:hasTask a owl:ObjectProperty ;
+    rdfs:label "hasTask"@en ;
+    rdfs:comment "Occupation has an occupational task"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Task ;
+    owl:inverseOf js:taskOfOccupation .
+
+js:taskNeedsSkill a owl:ObjectProperty ;
+    rdfs:label "taskNeedsSkill"@en ;
+    rdfs:comment "Task has a task-skill association curated for demo"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:Skill .
+
+js:AICapability a owl:Class ;
+    rdfs:label "AICapability"@en ;
+    rdfs:comment "Category used to assess possible AI-task overlap"@en .
+
+js:ExposureAssessment a owl:Class ;
+    rdfs:label "ExposureAssessment"@en ;
+    rdfs:comment "Project-curated overlap decision, not an official O*NET score"@en .
+
+js:TransitionRoute a owl:Class ;
+    rdfs:label "TransitionRoute"@en ;
+    rdfs:comment "Potential transition from source occupation to target occupation"@en .
+
+js:Skill a owl:Class ;
+    rdfs:label "Skill"@en ;
+    rdfs:comment "Human ability or learned competency"@en .
+
+js:Task a owl:Class ;
+    rdfs:label "Task"@en ;
+    rdfs:comment "Work activity or job duty stated by O*NET"@en .
+
+js:Occupation a owl:Class ;
+    rdfs:label "Occupation"@en ;
+    rdfs:comment "A distinct O*NET occupation"@en .
+

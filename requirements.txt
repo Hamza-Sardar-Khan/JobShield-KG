@@ -1,0 +1,4 @@
+rdflib==7.6.0
+streamlit==1.51.0
+llama-cpp-python==0.3.16
+reportlab>=4.2,<5

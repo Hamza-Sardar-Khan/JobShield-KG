@@ -1,0 +1,10 @@
+# Inferred hasTaskSkill via OWL property chain hasTask / taskNeedsSkill.
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX res: <https://jobshield.example.org/resource/>
+PREFIX occ: <https://jobshield.example.org/resource/occupation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?occupation ?skill WHERE {
+ ?occ js:hasTaskSkill ?s ; rdfs:label ?occupation .
+ ?s rdfs:label ?skill .
+} ORDER BY ?occupation ?skill LIMIT 50

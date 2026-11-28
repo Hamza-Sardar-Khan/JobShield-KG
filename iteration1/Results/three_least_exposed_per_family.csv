@@ -1,0 +1,11 @@
+family,occupation,exposure_percent,rank_within_family
+"Arts, Design, Entertainment, Sports, and Media",Technical Writers,75.0,1
+Business and Financial Operations,Human Resources Specialists,0.0,1
+Business and Financial Operations,Training and Development Specialists,33.33,2
+Business and Financial Operations,Market Research Analysts and Marketing Specialists,75.0,3
+Computer and Mathematical,Computer User Support Specialists,0.0,1
+Computer and Mathematical,Business Intelligence Analysts,50.0,2
+Computer and Mathematical,Software Developers,50.0,3
+Office and Administrative Support,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",33.33,1
+Office and Administrative Support,Customer Service Representatives,50.0,2
+Office and Administrative Support,"Bookkeeping, Accounting, and Auditing Clerks",66.67,3

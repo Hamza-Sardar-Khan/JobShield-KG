@@ -1,0 +1,1626 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix js: <https://jobshield.example.org/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix res: <https://jobshield.example.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+js:HighExposureOccupation a owl:Class ;
+    rdfs:label "HighExposureOccupation"@en ;
+    rdfs:comment "Occupation with curated AI-overlap share greater than 0.60 over sampled core tasks"@en ;
+    rdfs:subClassOf js:ExposedOccupation .
+
+js:WorkContext a owl:Class ;
+    rdfs:label "WorkContext"@en ;
+    rdfs:comment "Additional occupational context"@en .
+
+js:aiOverlap a owl:DatatypeProperty ;
+    rdfs:label "aiOverlap"@en ;
+    rdfs:comment "Whether capability is AI-assisted under a classroom rubric"@en ;
+    rdfs:domain js:AICapability ;
+    rdfs:range xsd:boolean .
+
+js:assessedCapability a owl:ObjectProperty ;
+    rdfs:label "assessedCapability"@en ;
+    rdfs:comment "Exposure assessment refers to AI capability"@en ;
+    rdfs:domain js:ExposureAssessment ;
+    rdfs:range js:AICapability .
+
+js:assessmentBasis a owl:DatatypeProperty ;
+    rdfs:label "assessmentBasis"@en ;
+    rdfs:comment "Text explaining the project-curated decision"@en ;
+    rdfs:domain js:ExposureAssessment ;
+    rdfs:range xsd:string .
+
+js:coreInSample a owl:DatatypeProperty ;
+    rdfs:label "coreInSample"@en ;
+    rdfs:comment "Whether sampled task is treated as core in the demonstrator"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range xsd:boolean .
+
+js:dataProvenance a owl:DatatypeProperty ;
+    rdfs:label "dataProvenance"@en ;
+    rdfs:comment "Source type and annotation provenance"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range xsd:string .
+
+js:evidencedBy a owl:ObjectProperty ;
+    rdfs:label "evidencedBy"@en ;
+    rdfs:comment "A resource can be traced to an evidence source"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:EvidenceSource .
+
+js:exposureShare a owl:DatatypeProperty ;
+    rdfs:label "exposureShare"@en ;
+    rdfs:comment "Computed fraction of curated core tasks with AI overlap"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range xsd:decimal .
+
+js:fromOccupation a owl:ObjectProperty ;
+    rdfs:label "fromOccupation"@en ;
+    rdfs:comment "Transition route begins at occupation"@en ;
+    rdfs:domain js:TransitionRoute ;
+    rdfs:range js:Occupation .
+
+js:gapCount a owl:DatatypeProperty ;
+    rdfs:label "gapCount"@en ;
+    rdfs:comment "Number of missing target skills under the simplified model"@en ;
+    rdfs:domain js:TransitionRoute ;
+    rdfs:range xsd:integer .
+
+js:hasAssessment a owl:ObjectProperty ;
+    rdfs:label "hasAssessment"@en ;
+    rdfs:comment "Task has a curated exposure assessment"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:ExposureAssessment .
+
+js:hasCapability a owl:ObjectProperty ;
+    rdfs:label "hasCapability"@en ;
+    rdfs:comment "Task overlaps a project-defined capability category"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:AICapability .
+
+js:hasCoreTask a owl:ObjectProperty ;
+    rdfs:label "hasCoreTask"@en ;
+    rdfs:comment "Occupation has a task marked core in selected extract"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:CoreTask ;
+    rdfs:subPropertyOf js:hasTask .
+
+js:hasSkillCategory a owl:ObjectProperty ;
+    rdfs:label "hasSkillCategory"@en ;
+    rdfs:comment "Skill belongs to grouping"@en ;
+    rdfs:domain js:Skill ;
+    rdfs:range js:SkillCategory .
+
+js:hasTaskSkill a owl:ObjectProperty ;
+    rdfs:label "hasTaskSkill"@en ;
+    rdfs:comment "Inferred occupation skill through a task-skill link"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Skill ;
+    owl:propertyChainAxiom res:property-chain-has-task-skill .
+
+js:inFamily a owl:ObjectProperty ;
+    rdfs:label "inFamily"@en ;
+    rdfs:comment "Occupation belongs to a broad SOC family"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:OccupationFamily .
+
+js:relatedOccupation a owl:ObjectProperty ;
+    rdfs:label "relatedOccupation"@en ;
+    rdfs:comment "Project-curated plausible transition to related occupation"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Occupation .
+
+js:requiresSkill a owl:ObjectProperty ;
+    rdfs:label "requiresSkill"@en ;
+    rdfs:comment "Occupation requires a skill (curated demonstration mapping)"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Skill ;
+    owl:inverseOf js:neededByOccupation .
+
+js:socCode a owl:DatatypeProperty ;
+    rdfs:label "socCode"@en ;
+    rdfs:comment "O*NET SOC occupation code"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range xsd:string .
+
+js:taskOrder a owl:DatatypeProperty ;
+    rdfs:label "taskOrder"@en ;
+    rdfs:comment "Order in sample"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range xsd:integer .
+
+js:toOccupation a owl:ObjectProperty ;
+    rdfs:label "toOccupation"@en ;
+    rdfs:comment "Transition route ends at occupation"@en ;
+    rdfs:domain js:TransitionRoute ;
+    rdfs:range js:Occupation .
+
+<https://jobshield.example.org/resource/occupation/27-3042.00> a js:Occupation ;
+    rdfs:label "Technical Writers"@en ;
+    dct:source <https://www.onetonline.org/link/details/27-3042.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/27-3042.00/01>,
+        <https://jobshield.example.org/resource/task/27-3042.00/02>,
+        <https://jobshield.example.org/resource/task/27-3042.00/03>,
+        <https://jobshield.example.org/resource/task/27-3042.00/04> ;
+    js:hasTask <https://jobshield.example.org/resource/task/27-3042.00/05>,
+        <https://jobshield.example.org/resource/task/27-3042.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/arts-design-entertainment-sports-and-media> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-visualization>,
+        <https://jobshield.example.org/resource/skill/documentation-tools>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "27-3042.00" .
+
+<https://jobshield.example.org/resource/occupation/43-9021.00> a js:Occupation ;
+    rdfs:label "Data Entry Keyers"@en ;
+    dct:source <https://www.onetonline.org/link/details/43-9021.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/43-9021.00/01>,
+        <https://jobshield.example.org/resource/task/43-9021.00/02>,
+        <https://jobshield.example.org/resource/task/43-9021.00/03>,
+        <https://jobshield.example.org/resource/task/43-9021.00/04>,
+        <https://jobshield.example.org/resource/task/43-9021.00/05> ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-9021.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/office-and-administrative-support> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/15-2051.01>,
+        <https://jobshield.example.org/resource/occupation/43-3031.00>,
+        <https://jobshield.example.org/resource/occupation/43-6014.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/monitoring>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use>,
+        <https://jobshield.example.org/resource/skill/time-management>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "43-9021.00" .
+
+js:ExposedOccupation a owl:Class ;
+    rdfs:label "ExposedOccupation"@en ;
+    rdfs:comment "Occupation with at least one selected core task overlapping an AI capability"@en ;
+    rdfs:subClassOf js:Occupation .
+
+js:neededByOccupation a owl:ObjectProperty ;
+    rdfs:label "neededByOccupation"@en ;
+    rdfs:comment "Inverse relationship from skill to an occupation"@en ;
+    rdfs:domain js:Skill ;
+    rdfs:range js:Occupation .
+
+js:taskOfOccupation a owl:ObjectProperty ;
+    rdfs:label "taskOfOccupation"@en ;
+    rdfs:comment "Task belongs to an occupation"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:Occupation .
+
+<https://jobshield.example.org/resource/assessment/13-1071.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1071.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1071.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1071.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:assessmentBasis "Updating or retrieving electronic records can be partly automated; physical records may not" .
+
+<https://jobshield.example.org/resource/assessment/13-1071.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1071.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-classification> ;
+    js:assessmentBasis "Categorizing textual or digital records can be partly AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/13-1151.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1151.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:assessmentBasis "Drafting and editing routine texts can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/13-1151.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1151.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1151.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1151.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:assessmentBasis "Selected computational analysis can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/13-1161.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/report-generation> ;
+    js:assessmentBasis "Draft reports can be produced with AI; human verification remains necessary" .
+
+<https://jobshield.example.org/resource/assessment/13-1161.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-extraction> ;
+    js:assessmentBasis "Extracting structured fields from documents can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/13-1161.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1161.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:assessmentBasis "Selected computational analysis can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/13-1161.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/13-1161.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:assessmentBasis "Selected computational analysis can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/15-1232.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1232.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:assessmentBasis "Physical manipulation of equipment or materials is not treated as generative-AI automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1232.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1232.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1232.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:assessmentBasis "Physical manipulation of equipment or materials is not treated as generative-AI automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1232.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1252.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1252.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/software-development> ;
+    js:assessmentBasis "Selected coding and tests can be AI-assisted; not all engineering judgement" .
+
+<https://jobshield.example.org/resource/assessment/15-1252.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-1252.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/software-development> ;
+    js:assessmentBasis "Selected coding and tests can be AI-assisted; not all engineering judgement" .
+
+<https://jobshield.example.org/resource/assessment/15-1252.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:assessmentBasis "Drafting and editing routine texts can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/15-1252.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-2051.01/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/report-generation> ;
+    js:assessmentBasis "Draft reports can be produced with AI; human verification remains necessary" .
+
+<https://jobshield.example.org/resource/assessment/15-2051.01/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/software-development> ;
+    js:assessmentBasis "Selected coding and tests can be AI-assisted; not all engineering judgement" .
+
+<https://jobshield.example.org/resource/assessment/15-2051.01/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-2051.01/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/15-2051.01/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:assessmentBasis "Selected computational analysis can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/15-2051.01/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:assessmentBasis "Drafting and editing routine texts can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/27-3042.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:assessmentBasis "Drafting and editing routine texts can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/27-3042.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:assessmentBasis "Updating or retrieving electronic records can be partly automated; physical records may not" .
+
+<https://jobshield.example.org/resource/assessment/27-3042.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:assessmentBasis "Drafting and editing routine texts can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/27-3042.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/27-3042.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/27-3042.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-3031.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:assessmentBasis "Structured digital data handling can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-3031.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-validation> ;
+    js:assessmentBasis "Checking machine-readable entries for discrepancies can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-3031.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-3031.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:assessmentBasis "Structured digital data handling can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-3031.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:assessmentBasis "Physical manipulation of equipment or materials is not treated as generative-AI automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-3031.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-classification> ;
+    js:assessmentBasis "Categorizing textual or digital records can be partly AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-4051.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-4051.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:assessmentBasis "Updating or retrieving electronic records can be partly automated; physical records may not" .
+
+<https://jobshield.example.org/resource/assessment/43-4051.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:assessmentBasis "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-4051.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-4051.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:assessmentBasis "Structured digital data handling can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-4051.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:assessmentBasis "Drafting and editing routine texts can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-6014.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-6014.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-6014.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:assessmentBasis "Structured digital data handling can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-6014.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:assessmentBasis "Drafting and editing routine texts can be AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-6014.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:assessmentBasis "Physical manipulation of equipment or materials is not treated as generative-AI automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-6014.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:assessmentBasis "Updating or retrieving electronic records can be partly automated; physical records may not" .
+
+<https://jobshield.example.org/resource/assessment/43-9021.00/01> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-validation> ;
+    js:assessmentBasis "Checking machine-readable entries for discrepancies can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-9021.00/02> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:assessmentBasis "Structured digital data handling can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-9021.00/03> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-validation> ;
+    js:assessmentBasis "Checking machine-readable entries for discrepancies can be partially AI-assisted" .
+
+<https://jobshield.example.org/resource/assessment/43-9021.00/04> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:assessmentBasis "Updating or retrieving electronic records can be partly automated; physical records may not" .
+
+<https://jobshield.example.org/resource/assessment/43-9021.00/05> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:assessmentBasis "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable" .
+
+<https://jobshield.example.org/resource/assessment/43-9021.00/06> a js:ExposureAssessment ;
+    js:assessedCapability <https://jobshield.example.org/resource/capability/data-extraction> ;
+    js:assessmentBasis "Extracting structured fields from documents can be partially AI-assisted" .
+
+res:core-task-skill-restriction a owl:Restriction ;
+    owl:onProperty js:taskNeedsSkill ;
+    owl:someValuesFrom js:Skill .
+
+<https://jobshield.example.org/resource/family/arts-design-entertainment-sports-and-media> a js:OccupationFamily ;
+    rdfs:label "Arts, Design, Entertainment, Sports, and Media"@en .
+
+<https://jobshield.example.org/resource/occupation/13-1161.00> a js:Occupation ;
+    rdfs:label "Market Research Analysts and Marketing Specialists"@en ;
+    dct:source <https://www.onetonline.org/link/details/13-1161.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/13-1161.00/01>,
+        <https://jobshield.example.org/resource/task/13-1161.00/02>,
+        <https://jobshield.example.org/resource/task/13-1161.00/03>,
+        <https://jobshield.example.org/resource/task/13-1161.00/04> ;
+    js:hasTask <https://jobshield.example.org/resource/task/13-1161.00/05>,
+        <https://jobshield.example.org/resource/task/13-1161.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/business-and-financial-operations> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/13-1071.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/data-visualization>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/statistical-reasoning>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "13-1161.00" .
+
+<https://jobshield.example.org/resource/occupation/15-1232.00> a js:Occupation ;
+    rdfs:label "Computer User Support Specialists"@en ;
+    dct:source <https://www.onetonline.org/link/details/15-1232.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/15-1232.00/01>,
+        <https://jobshield.example.org/resource/task/15-1232.00/02>,
+        <https://jobshield.example.org/resource/task/15-1232.00/03> ;
+    js:hasTask <https://jobshield.example.org/resource/task/15-1232.00/04>,
+        <https://jobshield.example.org/resource/task/15-1232.00/05>,
+        <https://jobshield.example.org/resource/task/15-1232.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/computer-and-mathematical> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/15-1252.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/hardware-maintenance>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/service-orientation>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/systems-analysis>,
+        <https://jobshield.example.org/resource/skill/troubleshooting> ;
+    js:socCode "15-1232.00" .
+
+<https://jobshield.example.org/resource/occupation/15-1252.00> a js:Occupation ;
+    rdfs:label "Software Developers"@en ;
+    dct:source <https://www.onetonline.org/link/details/15-1252.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/15-1252.00/01>,
+        <https://jobshield.example.org/resource/task/15-1252.00/02>,
+        <https://jobshield.example.org/resource/task/15-1252.00/03>,
+        <https://jobshield.example.org/resource/task/15-1252.00/04> ;
+    js:hasTask <https://jobshield.example.org/resource/task/15-1252.00/05>,
+        <https://jobshield.example.org/resource/task/15-1252.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/computer-and-mathematical> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/complex-problem-solving>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/programming>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/software-testing>,
+        <https://jobshield.example.org/resource/skill/systems-analysis>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "15-1252.00" .
+
+<https://jobshield.example.org/resource/occupation/43-3031.00> a js:Occupation ;
+    rdfs:label "Bookkeeping, Accounting, and Auditing Clerks"@en ;
+    dct:source <https://www.onetonline.org/link/details/43-3031.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/43-3031.00/01>,
+        <https://jobshield.example.org/resource/task/43-3031.00/02>,
+        <https://jobshield.example.org/resource/task/43-3031.00/03> ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-3031.00/04>,
+        <https://jobshield.example.org/resource/task/43-3031.00/05>,
+        <https://jobshield.example.org/resource/task/43-3031.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/office-and-administrative-support> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/15-2051.01> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/accounting-software>,
+        <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/mathematics>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "43-3031.00" .
+
+<https://jobshield.example.org/resource/occupation/43-4051.00> a js:Occupation ;
+    rdfs:label "Customer Service Representatives"@en ;
+    dct:source <https://www.onetonline.org/link/details/43-4051.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/43-4051.00/01>,
+        <https://jobshield.example.org/resource/task/43-4051.00/02> ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-4051.00/03>,
+        <https://jobshield.example.org/resource/task/43-4051.00/04>,
+        <https://jobshield.example.org/resource/task/43-4051.00/05>,
+        <https://jobshield.example.org/resource/task/43-4051.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/office-and-administrative-support> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/13-1071.00>,
+        <https://jobshield.example.org/resource/occupation/15-1232.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/service-orientation>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/time-management>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "43-4051.00" .
+
+<https://jobshield.example.org/resource/occupation/43-6014.00> a js:Occupation ;
+    rdfs:label "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"@en ;
+    dct:source <https://www.onetonline.org/link/details/43-6014.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/43-6014.00/01>,
+        <https://jobshield.example.org/resource/task/43-6014.00/02>,
+        <https://jobshield.example.org/resource/task/43-6014.00/03> ;
+    js:hasTask <https://jobshield.example.org/resource/task/43-6014.00/04>,
+        <https://jobshield.example.org/resource/task/43-6014.00/05>,
+        <https://jobshield.example.org/resource/task/43-6014.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/office-and-administrative-support> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/13-1151.00>,
+        <https://jobshield.example.org/resource/occupation/43-4051.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/records-management>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use>,
+        <https://jobshield.example.org/resource/skill/time-management>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "43-6014.00" .
+
+res:property-chain-has-task-skill rdf:first js:hasTask ;
+    rdf:rest ( js:taskNeedsSkill ) .
+
+<https://jobshield.example.org/resource/skill/accounting-software> a js:TechnicalSkill ;
+    rdfs:label "Accounting Software"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/skill/active-learning> a js:EssentialSkill ;
+    rdfs:label "Active Learning"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/professional> .
+
+<https://jobshield.example.org/resource/skill/complex-problem-solving> a js:TransferableSkill ;
+    rdfs:label "Complex Problem Solving"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/professional> .
+
+<https://jobshield.example.org/resource/skill/instructional-design> a js:TechnicalSkill ;
+    rdfs:label "Instructional Design"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/professional> .
+
+<https://jobshield.example.org/resource/skill/learning-strategies> a js:EssentialSkill ;
+    rdfs:label "Learning Strategies"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/professional> .
+
+<https://jobshield.example.org/resource/skill/regulatory-knowledge> a js:TechnicalSkill ;
+    rdfs:label "Regulatory Knowledge"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/professional> .
+
+<https://jobshield.example.org/resource/skill/sql> a js:TechnicalSkill ;
+    rdfs:label "SQL"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/task/13-1071.00/01> a js:CoreTask ;
+    rdfs:label "Interpret and explain human resources policies, procedures, laws, standards, or regulations."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1071.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1071.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/13-1071.00/02> a js:CoreTask ;
+    rdfs:label "Hire employees and process hiring-related paperwork."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1071.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1071.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/13-1071.00/03> a js:CoreTask ;
+    rdfs:label "Maintain current knowledge of Equal Employment Opportunity (EEO) and affirmative action guidelines and laws, such as the Americans with Disabilities Act (ADA)."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1071.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1071.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/13-1071.00/04> a js:Task ;
+    rdfs:label "Prepare or maintain employment records related to events, such as hiring, termination, leaves, transfers, or promotions, using human resources management system software."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1071.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1071.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/records-management>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/13-1071.00/05> a js:Task ;
+    rdfs:label "Address employee relations issues, such as harassment allegations, work complaints, or other employee concerns."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1071.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1071.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/13-1071.00/06> a js:Task ;
+    rdfs:label "Review employment applications and job orders to match applicants with job requirements."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1071.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1071.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-classification> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/13-1151.00/01> a js:CoreTask ;
+    rdfs:label "Present information with a variety of instructional techniques or formats, such as role playing, simulations, team exercises, group discussions, videos, or lectures."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1151.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1151.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/13-1151.00/02> a js:CoreTask ;
+    rdfs:label "Obtain, organize, or develop training procedure manuals, guides, or course materials, such as handouts or visual materials."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1151.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1151.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/13-1151.00/03> a js:CoreTask ;
+    rdfs:label "Evaluate modes of training delivery, such as in-person or virtual, to optimize training effectiveness, training costs, or environmental impacts."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1151.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1151.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/13-1151.00/04> a js:Task ;
+    rdfs:label "Offer specific training programs to help workers maintain or improve job skills."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1151.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1151.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/13-1151.00/05> a js:Task ;
+    rdfs:label "Assess training needs through surveys, interviews with employees, focus groups, or consultation with managers, instructors, or customer representatives."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1151.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1151.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/13-1151.00/06> a js:Task ;
+    rdfs:label "Monitor, evaluate, or record training activities or program effectiveness."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1151.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1151.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/13-1161.00/01> a js:CoreTask ;
+    rdfs:label "Prepare reports of findings, illustrating data graphically and translating complex findings into written text."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1161.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1161.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/report-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-visualization>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/13-1161.00/02> a js:CoreTask ;
+    rdfs:label "Seek and provide information to help companies determine their position in the marketplace."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1161.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1161.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-extraction> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/13-1161.00/03> a js:CoreTask ;
+    rdfs:label "Conduct research on consumer opinions and marketing strategies, collaborating with marketing professionals, statisticians, pollsters, and other professionals."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1161.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1161.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/13-1161.00/04> a js:CoreTask ;
+    rdfs:label "Collect and analyze data on customer demographics, preferences, needs, and buying habits to identify potential markets and factors affecting product demand."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1161.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1161.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/statistical-reasoning> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/13-1161.00/05> a js:Task ;
+    rdfs:label "Devise and evaluate methods and procedures for collecting data, such as surveys, opinion polls, or questionnaires, or arrange to obtain existing data."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1161.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1161.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/13-1161.00/06> a js:Task ;
+    rdfs:label "Gather data on competitors and analyze their prices, sales, and method of marketing and distribution."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-13-1161.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/13-1161.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/statistical-reasoning> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/15-1232.00/01> a js:CoreTask ;
+    rdfs:label "Oversee the daily performance of computer systems."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1232.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1232.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/15-1232.00/02> a js:CoreTask ;
+    rdfs:label "Set up equipment for employee use, performing or ensuring proper installation of cables, operating systems, or appropriate software."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1232.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1232.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/hardware-maintenance>,
+        <https://jobshield.example.org/resource/skill/troubleshooting> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/15-1232.00/03> a js:CoreTask ;
+    rdfs:label "Read technical manuals, confer with users, or conduct computer diagnostics to investigate and resolve problems or to provide technical assistance and support."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1232.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1232.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/15-1232.00/04> a js:Task ;
+    rdfs:label "Answer user inquiries regarding computer software or hardware operation to resolve problems."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1232.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1232.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/15-1232.00/05> a js:Task ;
+    rdfs:label "Install and perform minor repairs to hardware, software, or peripheral equipment, following design or installation specifications."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1232.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1232.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/hardware-maintenance>,
+        <https://jobshield.example.org/resource/skill/troubleshooting> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/15-1232.00/06> a js:Task ;
+    rdfs:label "Confer with staff, users, and management to establish requirements for new systems or modifications."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1232.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1232.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/15-1252.00/01> a js:CoreTask ;
+    rdfs:label "Analyze user needs and software requirements to determine feasibility of design within time and cost constraints."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1252.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1252.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/15-1252.00/02> a js:CoreTask ;
+    rdfs:label "Develop or direct software system testing or validation procedures, programming, or documentation."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1252.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1252.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/software-development> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/programming>,
+        <https://jobshield.example.org/resource/skill/software-testing> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/15-1252.00/03> a js:CoreTask ;
+    rdfs:label "Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1252.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1252.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/15-1252.00/04> a js:CoreTask ;
+    rdfs:label "Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1252.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1252.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/software-development> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/programming>,
+        <https://jobshield.example.org/resource/skill/software-testing> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/15-1252.00/05> a js:Task ;
+    rdfs:label "Prepare reports or correspondence concerning project specifications, activities, or status."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1252.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1252.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/15-1252.00/06> a js:Task ;
+    rdfs:label "Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-1252.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-1252.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/15-2051.01/01> a js:CoreTask ;
+    rdfs:label "Generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-2051.01> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-2051.01/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/report-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/data-visualization> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/15-2051.01/02> a js:CoreTask ;
+    rdfs:label "Maintain or update business intelligence tools, databases, dashboards, systems, or methods."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-2051.01> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-2051.01/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/software-development> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/programming> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/15-2051.01/03> a js:CoreTask ;
+    rdfs:label "Manage timely flow of business intelligence information to users."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-2051.01> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-2051.01/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/15-2051.01/04> a js:CoreTask ;
+    rdfs:label "Provide technical support for existing reports, dashboards, or other tools."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-2051.01> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-2051.01/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/15-2051.01/05> a js:Task ;
+    rdfs:label "Identify and analyze industry or geographic trends with business strategy implications."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-2051.01> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-2051.01/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-analysis> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/statistical-reasoning> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/15-2051.01/06> a js:Task ;
+    rdfs:label "Document specifications for business intelligence or information technology reports, dashboards, or other outputs."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-15-2051.01> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/15-2051.01/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/27-3042.00/01> a js:CoreTask ;
+    rdfs:label "Organize material and complete writing assignment according to set standards regarding order, clarity, conciseness, style, and terminology."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-27-3042.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/27-3042.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/documentation-tools>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/27-3042.00/02> a js:CoreTask ;
+    rdfs:label "Maintain records and files of work and revisions."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-27-3042.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/27-3042.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/27-3042.00/03> a js:CoreTask ;
+    rdfs:label "Edit, standardize, or make changes to material prepared by other writers or establishment personnel."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-27-3042.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/27-3042.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/documentation-tools>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/27-3042.00/04> a js:CoreTask ;
+    rdfs:label "Analyze developments in specific field to determine need for revisions in previously published materials and development of new material."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-27-3042.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/27-3042.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/27-3042.00/05> a js:Task ;
+    rdfs:label "Review published materials and recommend revisions or changes in scope, format, content, and methods of reproduction and binding."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-27-3042.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/27-3042.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/27-3042.00/06> a js:Task ;
+    rdfs:label "Select photographs, drawings, sketches, diagrams, and charts to illustrate material."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-27-3042.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/27-3042.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/43-3031.00/01> a js:CoreTask ;
+    rdfs:label "Operate computers programmed with accounting software to record, store, and analyze information."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-3031.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-3031.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/mathematics>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/43-3031.00/02> a js:CoreTask ;
+    rdfs:label "Check figures, postings, and documents for correct entry, mathematical accuracy, and proper codes."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-3031.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-3031.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-validation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-accuracy> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/43-3031.00/03> a js:CoreTask ;
+    rdfs:label "Comply with federal, state, and company policies, procedures, and regulations."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-3031.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-3031.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/43-3031.00/04> a js:Task ;
+    rdfs:label "Operate 10-key calculators, typewriters, and copy machines to perform calculations and produce documents."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-3031.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-3031.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/mathematics>,
+        <https://jobshield.example.org/resource/skill/spreadsheet-use> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/43-3031.00/05> a js:Task ;
+    rdfs:label "Receive, record, and bank cash, checks, and vouchers."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-3031.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-3031.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/spreadsheet-use> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/43-3031.00/06> a js:Task ;
+    rdfs:label "Code documents according to company procedures."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-3031.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-3031.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-classification> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-accuracy> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/43-4051.00/01> a js:CoreTask ;
+    rdfs:label "Confer with customers by telephone or in person to provide information about products or services, take or enter orders, cancel accounts, or obtain details of complaints."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-4051.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-4051.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/43-4051.00/02> a js:CoreTask ;
+    rdfs:label "Keep records of customer interactions or transactions, recording details of inquiries, complaints, or comments, as well as actions taken."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-4051.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-4051.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/43-4051.00/03> a js:Task ;
+    rdfs:label "Check to ensure that appropriate changes were made to resolve customers' problems."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-4051.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-4051.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-judgement> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/43-4051.00/04> a js:Task ;
+    rdfs:label "Contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-4051.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-4051.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/43-4051.00/05> a js:Task ;
+    rdfs:label "Determine charges for services requested, collect deposits or payments, or arrange for billing."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-4051.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-4051.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/service-orientation> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/43-4051.00/06> a js:Task ;
+    rdfs:label "Complete contract forms, prepare change of address records, or issue service discontinuance orders, using computers."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-4051.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-4051.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/43-6014.00/01> a js:CoreTask ;
+    rdfs:label "Answer telephones and give information to callers, take messages, or transfer calls to appropriate individuals."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-6014.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-6014.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/43-6014.00/02> a js:CoreTask ;
+    rdfs:label "Greet visitors or callers and handle their inquiries or direct them to the appropriate persons according to their needs."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-6014.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-6014.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/43-6014.00/03> a js:CoreTask ;
+    rdfs:label "Create, maintain, and enter information into databases."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-6014.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-6014.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/spreadsheet-use> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/43-6014.00/04> a js:Task ;
+    rdfs:label "Use computers for various applications, such as database management or word processing."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-6014.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-6014.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/text-generation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/43-6014.00/05> a js:Task ;
+    rdfs:label "Operate office equipment, such as fax machines, copiers, or phone systems and arrange for repairs when equipment malfunctions."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-6014.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-6014.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/physical-handling> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/time-management> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/43-6014.00/06> a js:Task ;
+    rdfs:label "Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-6014.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-6014.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/records-management>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 6 .
+
+<https://jobshield.example.org/resource/task/43-9021.00/01> a js:CoreTask ;
+    rdfs:label "Locate and correct data entry errors, or report them to supervisors."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-9021.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-9021.00/01> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-validation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/monitoring> ;
+    js:taskOrder 1 .
+
+<https://jobshield.example.org/resource/task/43-9021.00/02> a js:CoreTask ;
+    rdfs:label "Compile, sort, and verify the accuracy of data before it is entered."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-9021.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-9021.00/02> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-processing> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/spreadsheet-use> ;
+    js:taskOrder 2 .
+
+<https://jobshield.example.org/resource/task/43-9021.00/03> a js:CoreTask ;
+    rdfs:label "Compare data with source documents, or re-enter data in verification format to detect errors."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-9021.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-9021.00/03> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-validation> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/monitoring> ;
+    js:taskOrder 3 .
+
+<https://jobshield.example.org/resource/task/43-9021.00/04> a js:CoreTask ;
+    rdfs:label "Store completed documents in appropriate locations."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-9021.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-9021.00/04> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/records-management> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:taskOrder 4 .
+
+<https://jobshield.example.org/resource/task/43-9021.00/05> a js:CoreTask ;
+    rdfs:label "Select materials needed to complete work assignments."@en ;
+    js:coreInSample true ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-9021.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-9021.00/05> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/human-coordination> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/active-listening> ;
+    js:taskOrder 5 .
+
+<https://jobshield.example.org/resource/task/43-9021.00/06> a js:Task ;
+    rdfs:label "Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners."@en ;
+    js:coreInSample false ;
+    js:evidencedBy <https://jobshield.example.org/resource/source/onet-43-9021.00> ;
+    js:hasAssessment <https://jobshield.example.org/resource/assessment/43-9021.00/06> ;
+    js:hasCapability <https://jobshield.example.org/resource/capability/data-extraction> ;
+    js:taskNeedsSkill <https://jobshield.example.org/resource/skill/data-accuracy>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension> ;
+    js:taskOrder 6 .
+
+js:hasTask a owl:ObjectProperty ;
+    rdfs:label "hasTask"@en ;
+    rdfs:comment "Occupation has an occupational task"@en ;
+    rdfs:domain js:Occupation ;
+    rdfs:range js:Task ;
+    owl:inverseOf js:taskOfOccupation .
+
+js:taskNeedsSkill a owl:ObjectProperty ;
+    rdfs:label "taskNeedsSkill"@en ;
+    rdfs:comment "Task has a task-skill association curated for demo"@en ;
+    rdfs:domain js:Task ;
+    rdfs:range js:Skill .
+
+<https://jobshield.example.org/resource/occupation/13-1071.00> a js:Occupation ;
+    rdfs:label "Human Resources Specialists"@en ;
+    dct:source <https://www.onetonline.org/link/details/13-1071.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/13-1071.00/01>,
+        <https://jobshield.example.org/resource/task/13-1071.00/02>,
+        <https://jobshield.example.org/resource/task/13-1071.00/03> ;
+    js:hasTask <https://jobshield.example.org/resource/task/13-1071.00/04>,
+        <https://jobshield.example.org/resource/task/13-1071.00/05>,
+        <https://jobshield.example.org/resource/task/13-1071.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/business-and-financial-operations> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/13-1151.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/records-management>,
+        <https://jobshield.example.org/resource/skill/regulatory-knowledge>,
+        <https://jobshield.example.org/resource/skill/speaking>,
+        <https://jobshield.example.org/resource/skill/writing> ;
+    js:socCode "13-1071.00" .
+
+<https://jobshield.example.org/resource/skill/systems-analysis> a js:TransferableSkill ;
+    rdfs:label "Systems Analysis"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+js:TransitionRoute a owl:Class ;
+    rdfs:label "TransitionRoute"@en ;
+    rdfs:comment "Potential transition from source occupation to target occupation"@en .
+
+<https://jobshield.example.org/resource/family/business-and-financial-operations> a js:OccupationFamily ;
+    rdfs:label "Business and Financial Operations"@en .
+
+<https://jobshield.example.org/resource/family/computer-and-mathematical> a js:OccupationFamily ;
+    rdfs:label "Computer and Mathematical"@en .
+
+<https://jobshield.example.org/resource/occupation/13-1151.00> a js:Occupation ;
+    rdfs:label "Training and Development Specialists"@en ;
+    dct:source <https://www.onetonline.org/link/details/13-1151.00> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/13-1151.00/01>,
+        <https://jobshield.example.org/resource/task/13-1151.00/02>,
+        <https://jobshield.example.org/resource/task/13-1151.00/03> ;
+    js:hasTask <https://jobshield.example.org/resource/task/13-1151.00/04>,
+        <https://jobshield.example.org/resource/task/13-1151.00/05>,
+        <https://jobshield.example.org/resource/task/13-1151.00/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/business-and-financial-operations> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-learning>,
+        <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/instructional-design>,
+        <https://jobshield.example.org/resource/skill/learning-strategies>,
+        <https://jobshield.example.org/resource/skill/monitoring>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/speaking> ;
+    js:socCode "13-1151.00" .
+
+<https://jobshield.example.org/resource/occupation/15-2051.01> a js:Occupation ;
+    rdfs:label "Business Intelligence Analysts"@en ;
+    dct:source <https://www.onetonline.org/link/details/15-2051.01> ;
+    js:dataProvenance "Occupation and sampled task text from O*NET 31.0 OnLine; skill associations and AI exposure are curated project judgments." ;
+    js:hasCoreTask <https://jobshield.example.org/resource/task/15-2051.01/01>,
+        <https://jobshield.example.org/resource/task/15-2051.01/02>,
+        <https://jobshield.example.org/resource/task/15-2051.01/03>,
+        <https://jobshield.example.org/resource/task/15-2051.01/04> ;
+    js:hasTask <https://jobshield.example.org/resource/task/15-2051.01/05>,
+        <https://jobshield.example.org/resource/task/15-2051.01/06> ;
+    js:inFamily <https://jobshield.example.org/resource/family/computer-and-mathematical> ;
+    js:relatedOccupation <https://jobshield.example.org/resource/occupation/13-1161.00> ;
+    js:requiresSkill <https://jobshield.example.org/resource/skill/active-listening>,
+        <https://jobshield.example.org/resource/skill/critical-thinking>,
+        <https://jobshield.example.org/resource/skill/data-analysis>,
+        <https://jobshield.example.org/resource/skill/data-visualization>,
+        <https://jobshield.example.org/resource/skill/mathematics>,
+        <https://jobshield.example.org/resource/skill/programming>,
+        <https://jobshield.example.org/resource/skill/reading-comprehension>,
+        <https://jobshield.example.org/resource/skill/sql>,
+        <https://jobshield.example.org/resource/skill/statistical-reasoning> ;
+    js:socCode "15-2051.01" .
+
+<https://jobshield.example.org/resource/skill/documentation-tools> a js:TechnicalSkill ;
+    rdfs:label "Documentation Tools"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/communication> .
+
+<https://jobshield.example.org/resource/skill/hardware-maintenance> a js:TechnicalSkill ;
+    rdfs:label "Hardware Maintenance"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/skill/service-orientation> a js:TransferableSkill ;
+    rdfs:label "Service Orientation"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/communication> .
+
+<https://jobshield.example.org/resource/skill/software-testing> a js:TechnicalSkill ;
+    rdfs:label "Software Testing"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/skill/troubleshooting> a js:TransferableSkill ;
+    rdfs:label "Troubleshooting"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/capability/data-classification> a js:AICapability ;
+    rdfs:label "Data Classification"@en ;
+    rdfs:comment "Categorizing textual or digital records can be partly AI-assisted"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/capability/data-extraction> a js:AICapability ;
+    rdfs:label "Data Extraction"@en ;
+    rdfs:comment "Extracting structured fields from documents can be partially AI-assisted"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/capability/report-generation> a js:AICapability ;
+    rdfs:label "Report Generation"@en ;
+    rdfs:comment "Draft reports can be produced with AI; human verification remains necessary"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/family/office-and-administrative-support> a js:OccupationFamily ;
+    rdfs:label "Office and Administrative Support"@en .
+
+<https://jobshield.example.org/resource/skill/mathematics> a js:EssentialSkill ;
+    rdfs:label "Mathematics"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/analytical> .
+
+<https://jobshield.example.org/resource/skill/monitoring> a js:EssentialSkill ;
+    rdfs:label "Monitoring"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/analytical> .
+
+<https://jobshield.example.org/resource/skill/records-management> a js:TechnicalSkill ;
+    rdfs:label "Records Management"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/skill/time-management> a js:TransferableSkill ;
+    rdfs:label "Time Management"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/professional> .
+
+js:OccupationFamily a owl:Class ;
+    rdfs:label "OccupationFamily"@en ;
+    rdfs:comment "Occupational family aligned to leading SOC code"@en .
+
+js:SkillCategory a owl:Class ;
+    rdfs:label "SkillCategory"@en ;
+    rdfs:comment "Grouping of related skills"@en .
+
+js:TransferableSkill a owl:Class ;
+    rdfs:label "TransferableSkill"@en ;
+    rdfs:comment "Skill potentially transferable across roles"@en ;
+    rdfs:subClassOf js:Skill .
+
+<https://jobshield.example.org/resource/skill/data-visualization> a js:TechnicalSkill ;
+    rdfs:label "Data Visualization"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/skill/programming> a js:TechnicalSkill ;
+    rdfs:label "Programming"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+<https://jobshield.example.org/resource/skill/statistical-reasoning> a js:TechnicalSkill ;
+    rdfs:label "Statistical Reasoning"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/analytical> .
+
+<https://jobshield.example.org/resource/capability/data-validation> a js:AICapability ;
+    rdfs:label "Data Validation"@en ;
+    rdfs:comment "Checking machine-readable entries for discrepancies can be partially AI-assisted"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/capability/software-development> a js:AICapability ;
+    rdfs:label "Software Development"@en ;
+    rdfs:comment "Selected coding and tests can be AI-assisted; not all engineering judgement"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/category/analytical> a js:SkillCategory ;
+    rdfs:label "Analytical"@en .
+
+<https://jobshield.example.org/resource/category/communication> a js:SkillCategory ;
+    rdfs:label "Communication"@en .
+
+<https://jobshield.example.org/resource/category/professional> a js:SkillCategory ;
+    rdfs:label "Professional"@en .
+
+<https://jobshield.example.org/resource/source/onet-13-1071.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Human Resources Specialists"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/13-1071.00" .
+
+<https://jobshield.example.org/resource/source/onet-13-1151.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Training and Development Specialists"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/13-1151.00" .
+
+<https://jobshield.example.org/resource/source/onet-13-1161.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Market Research Analysts and Marketing Specialists"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/13-1161.00" .
+
+<https://jobshield.example.org/resource/source/onet-15-1232.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Computer User Support Specialists"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/15-1232.00" .
+
+<https://jobshield.example.org/resource/source/onet-15-1252.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Software Developers"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/15-1252.00" .
+
+<https://jobshield.example.org/resource/source/onet-15-2051.01> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Business Intelligence Analysts"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/15-2051.01" .
+
+<https://jobshield.example.org/resource/source/onet-27-3042.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Technical Writers"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/27-3042.00" .
+
+<https://jobshield.example.org/resource/source/onet-43-3031.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Bookkeeping, Accounting, and Auditing Clerks"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/43-3031.00" .
+
+<https://jobshield.example.org/resource/source/onet-43-4051.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Customer Service Representatives"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/43-4051.00" .
+
+<https://jobshield.example.org/resource/source/onet-43-6014.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/43-6014.00" .
+
+<https://jobshield.example.org/resource/source/onet-43-9021.00> a js:EvidenceSource ;
+    rdfs:label "O*NET OnLine - Data Entry Keyers"@en ;
+    dct:identifier "https://www.onetonline.org/link/details/43-9021.00" .
+
+<https://jobshield.example.org/resource/skill/data-analysis> a js:TechnicalSkill ;
+    rdfs:label "Data Analysis"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/analytical> .
+
+<https://jobshield.example.org/resource/capability/data-analysis> a js:AICapability ;
+    rdfs:label "Data Analysis"@en ;
+    rdfs:comment "Selected computational analysis can be AI-assisted"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/capability/physical-handling> a js:AICapability ;
+    rdfs:label "Physical Handling"@en ;
+    rdfs:comment "Physical manipulation of equipment or materials is not treated as generative-AI automatable"@en ;
+    js:aiOverlap false .
+
+<https://jobshield.example.org/resource/skill/spreadsheet-use> a js:TechnicalSkill ;
+    rdfs:label "Spreadsheet Use"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/technical> .
+
+js:EssentialSkill a owl:Class ;
+    rdfs:label "EssentialSkill"@en ;
+    rdfs:comment "General-purpose essential skill"@en ;
+    rdfs:subClassOf js:Skill .
+
+js:Skill a owl:Class ;
+    rdfs:label "Skill"@en ;
+    rdfs:comment "Human ability or learned competency"@en .
+
+<https://jobshield.example.org/resource/skill/data-accuracy> a js:TechnicalSkill ;
+    rdfs:label "Data Accuracy"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/analytical> .
+
+<https://jobshield.example.org/resource/capability/data-processing> a js:AICapability ;
+    rdfs:label "Data Processing"@en ;
+    rdfs:comment "Structured digital data handling can be partially AI-assisted"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/capability/records-management> a js:AICapability ;
+    rdfs:label "Records Management"@en ;
+    rdfs:comment "Updating or retrieving electronic records can be partly automated; physical records may not"@en ;
+    js:aiOverlap true .
+
+<https://jobshield.example.org/resource/category/technical> a js:SkillCategory ;
+    rdfs:label "Technical"@en .
+
+js:EvidenceSource a owl:Class ;
+    rdfs:label "EvidenceSource"@en ;
+    rdfs:comment "Traceable original page or dataset for an explicit item"@en .
+
+js:TechnicalSkill a owl:Class ;
+    rdfs:label "TechnicalSkill"@en ;
+    rdfs:comment "Domain-specific technical skill"@en ;
+    rdfs:subClassOf js:Skill .
+
+<https://jobshield.example.org/resource/capability/text-generation> a js:AICapability ;
+    rdfs:label "Text Generation"@en ;
+    rdfs:comment "Drafting and editing routine texts can be AI-assisted"@en ;
+    js:aiOverlap true .
+
+js:AICapability a owl:Class ;
+    rdfs:label "AICapability"@en ;
+    rdfs:comment "Category used to assess possible AI-task overlap"@en .
+
+<https://jobshield.example.org/resource/skill/speaking> a js:EssentialSkill ;
+    rdfs:label "Speaking"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/communication> .
+
+<https://jobshield.example.org/resource/skill/writing> a js:EssentialSkill ;
+    rdfs:label "Writing"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/communication> .
+
+js:Occupation a owl:Class ;
+    rdfs:label "Occupation"@en ;
+    rdfs:comment "A distinct O*NET occupation"@en .
+
+<https://jobshield.example.org/resource/skill/active-listening> a js:EssentialSkill ;
+    rdfs:label "Active Listening"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/communication> .
+
+<https://jobshield.example.org/resource/skill/critical-thinking> a js:EssentialSkill ;
+    rdfs:label "Critical Thinking"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/analytical> .
+
+<https://jobshield.example.org/resource/capability/human-judgement> a js:AICapability ;
+    rdfs:label "Human Judgement"@en ;
+    rdfs:comment "Accountability, ethical discretion, and case-specific judgement are not treated as directly automatable"@en ;
+    js:aiOverlap false .
+
+<https://jobshield.example.org/resource/capability/human-coordination> a js:AICapability ;
+    rdfs:label "Human Coordination"@en ;
+    rdfs:comment "Live interpersonal care, negotiation, or facilitation is not treated as directly automatable"@en ;
+    js:aiOverlap false .
+
+<https://jobshield.example.org/resource/skill/reading-comprehension> a js:EssentialSkill ;
+    rdfs:label "Reading Comprehension"@en ;
+    js:hasSkillCategory <https://jobshield.example.org/resource/category/communication> .
+
+js:Task a owl:Class ;
+    rdfs:label "Task"@en ;
+    rdfs:comment "Work activity or job duty stated by O*NET"@en .
+
+js:CoreTask a owl:Class ;
+    rdfs:label "CoreTask"@en ;
+    rdfs:comment "Task explicitly marked as core in this curated extract"@en ;
+    rdfs:subClassOf js:Task,
+        res:core-task-skill-restriction .
+
+js:ExposureAssessment a owl:Class ;
+    rdfs:label "ExposureAssessment"@en ;
+    rdfs:comment "Project-curated overlap decision, not an official O*NET score"@en .
+

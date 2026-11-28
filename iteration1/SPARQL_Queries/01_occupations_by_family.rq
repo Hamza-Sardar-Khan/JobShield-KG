@@ -1,0 +1,12 @@
+# Query 01: occupation names, SOC codes and occupation families (basic graph pattern).
+# Corrected: avoids BIND into an already-bound variable.
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?occupation ?family ?socCode WHERE {
+  ?role a js:Occupation ;
+        rdfs:label ?occupation ;
+        js:socCode ?socCode ;
+        js:inFamily ?familyNode .
+  ?familyNode rdfs:label ?family .
+}
+ORDER BY ?family ?occupation

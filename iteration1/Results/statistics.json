@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-15",
+  "occupations": 11,
+  "selected_tasks": 66,
+  "skills": 28,
+  "capabilities": 12,
+  "ontology_triples": 186,
+  "instance_triples": 1190,
+  "combined_triples": 1376,
+  "core_sample_tasks": 38,
+  "data_provenance": "Official O*NET task statements, project-curated task-to-skill, core-sample and capability exposure annotations",
+  "derived_triples": 344,
+  "all_with_reasoning_triples": 1720,
+  "successful_queries": 12,
+  "failed_or_empty_query_results": {}
+}

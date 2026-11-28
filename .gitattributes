@@ -1,0 +1,4 @@
+# Preserve the byte-verified Iteration 1 release on every operating system.
+iteration1/** -text
+legacy/** -text
+evidence/iteration1-sha256.txt text eol=lf

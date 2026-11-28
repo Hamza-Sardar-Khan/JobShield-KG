@@ -1,0 +1,9 @@
+# Bind ?start (and optionally ?target) with RDFLib initBindings.
+# In GraphDB add VALUES ?start { <https://jobshield.example.org/resource/occupation/43-9021.00> } inside WHERE.
+PREFIX js: <https://jobshield.example.org/ontology#>
+SELECT DISTINCT ?start ?task ?skill ?target WHERE {
+  ?start (js:hasCoreTask|js:hasTask) ?task .
+  ?task js:taskNeedsSkill ?skill .
+  ?target js:requiresSkill ?skill .
+  FILTER (?start != ?target)
+} ORDER BY ?start ?task ?skill ?target

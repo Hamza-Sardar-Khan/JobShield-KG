@@ -1,0 +1,13 @@
+# Data Entry -> selected Task -> required Skill -> another Occupation (4 nodes).
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX res: <https://jobshield.example.org/resource/>
+PREFIX occ: <https://jobshield.example.org/resource/occupation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?taskLabel ?skillLabel ?otherOccupation WHERE {
+ occ:43-9021.00 (js:hasCoreTask|js:hasTask) ?task .
+ ?task rdfs:label ?taskLabel ; js:taskNeedsSkill ?skill .
+ ?other js:requiresSkill ?skill ; rdfs:label ?otherOccupation .
+ ?skill rdfs:label ?skillLabel .
+ FILTER(?other != occ:43-9021.00)
+} ORDER BY ?skillLabel ?otherOccupation LIMIT 40

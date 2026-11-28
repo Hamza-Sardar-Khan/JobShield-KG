@@ -1,0 +1,11 @@
+# Skills needed for BI Analyst (a data-analyst proxy) that Data Entry Keyers lack (multi-hop, NOT EXISTS).
+PREFIX js: <https://jobshield.example.org/ontology#>
+PREFIX res: <https://jobshield.example.org/resource/>
+PREFIX occ: <https://jobshield.example.org/resource/occupation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?missingSkill WHERE {
+ occ:15-2051.01 js:requiresSkill ?skill .
+ ?skill rdfs:label ?missingSkill .
+ FILTER NOT EXISTS { occ:43-9021.00 js:requiresSkill ?skill }
+} ORDER BY ?missingSkill
