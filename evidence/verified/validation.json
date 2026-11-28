@@ -1,0 +1,175 @@
+{
+  "snapshot_files": 67,
+  "counts": {
+    "schema": 186,
+    "instances": 1190,
+    "asserted": 1376,
+    "derived": 344,
+    "union": 1720,
+    "occupations": 11,
+    "core_tasks": 38
+  },
+  "typed_path_witnesses": 709,
+  "ordered_distinct_pairs": 110,
+  "reachable_pairs": 42,
+  "unreachable_pairs": 68,
+  "exposure_counts": {
+    "Bookkeeping, Accounting, and Auditing Clerks": [
+      2,
+      3
+    ],
+    "Business Intelligence Analysts": [
+      2,
+      4
+    ],
+    "Computer User Support Specialists": [
+      0,
+      3
+    ],
+    "Customer Service Representatives": [
+      1,
+      2
+    ],
+    "Data Entry Keyers": [
+      4,
+      5
+    ],
+    "Human Resources Specialists": [
+      0,
+      3
+    ],
+    "Market Research Analysts and Marketing Specialists": [
+      3,
+      4
+    ],
+    "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive": [
+      1,
+      3
+    ],
+    "Software Developers": [
+      2,
+      4
+    ],
+    "Technical Writers": [
+      3,
+      4
+    ],
+    "Training and Development Specialists": [
+      1,
+      3
+    ]
+  },
+  "queries": [
+    {
+      "file": "01_occupations_by_family.rq",
+      "rows": 11,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "02_ai_exposed_core_tasks.rq",
+      "rows": 4,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "03_role_skills_optional.rq",
+      "rows": 85,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "04_core_exposure_counts.rq",
+      "rows": 11,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "05_missing_skills_for_transition.rq",
+      "rows": 7,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "06_multihop_task_skill_occupation.rq",
+      "rows": 39,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "07_family_average_exposure.rq",
+      "rows": 4,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "08_related_occupations_paths.rq",
+      "rows": 9,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "09_inferred_reverse_task_ownership.rq",
+      "rows": 20,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "10_inferred_high_exposure_jobs.rq",
+      "rows": 4,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "11_inferred_task_skill_chain.rq",
+      "rows": 50,
+      "archived_multiset_equal": true
+    },
+    {
+      "file": "12_inferred_subproperty.rq",
+      "rows": 6,
+      "archived_multiset_equal": true
+    }
+  ],
+  "checks": {
+    "archive_members_sha256": true,
+    "byte_inventory": true,
+    "frozen_asserted_union": true,
+    "frozen_materialized_union": true,
+    "disjoint_asserted_and_derived": true,
+    "baseline_counts": true,
+    "01_occupations_by_family_shape": true,
+    "02_ai_exposed_core_tasks_shape": true,
+    "03_role_skills_optional_shape": true,
+    "04_core_exposure_counts_shape": true,
+    "05_missing_skills_for_transition_shape": true,
+    "06_multihop_task_skill_occupation_shape": true,
+    "07_family_average_exposure_shape": true,
+    "08_related_occupations_paths_shape": true,
+    "09_inferred_reverse_task_ownership_shape": true,
+    "10_inferred_high_exposure_jobs_shape": true,
+    "11_inferred_task_skill_chain_shape": true,
+    "12_inferred_subproperty_shape": true,
+    "all_three_edge_witnesses_equal_unlimited_sparql": true,
+    "sparql_reachability_43-3031.00": true,
+    "rank_members_43-3031.00": true,
+    "sparql_reachability_15-2051.01": true,
+    "rank_members_15-2051.01": true,
+    "sparql_reachability_15-1232.00": true,
+    "rank_members_15-1232.00": true,
+    "sparql_reachability_43-4051.00": true,
+    "rank_members_43-4051.00": true,
+    "sparql_reachability_43-9021.00": true,
+    "rank_members_43-9021.00": true,
+    "sparql_reachability_13-1071.00": true,
+    "rank_members_13-1071.00": true,
+    "sparql_reachability_13-1161.00": true,
+    "rank_members_13-1161.00": true,
+    "sparql_reachability_43-6014.00": true,
+    "rank_members_43-6014.00": true,
+    "sparql_reachability_15-1252.00": true,
+    "rank_members_15-1252.00": true,
+    "sparql_reachability_27-3042.00": true,
+    "rank_members_27-3042.00": true,
+    "sparql_reachability_13-1151.00": true,
+    "rank_members_13-1151.00": true,
+    "pair_distances_floyd_warshall_and_csv_sets": true,
+    "inference_1_new": true,
+    "inference_2_new": true,
+    "inference_3_new": true,
+    "inference_4_new": true,
+    "abstention": true,
+    "unseen_role_binding": true,
+    "threshold_class_extension": true
+  }
+}

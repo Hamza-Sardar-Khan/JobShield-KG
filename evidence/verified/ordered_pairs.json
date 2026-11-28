@@ -1,0 +1,2086 @@
+[
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Business Intelligence Analysts",
+    "hops": 1,
+    "shortest_path": [
+      "Bookkeeping, Accounting, and Auditing Clerks",
+      "Business Intelligence Analysts"
+    ],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Mathematics",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Computer User Support Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Speaking",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Service Orientation",
+      "Speaking",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Data Accuracy",
+      "Reading Comprehension",
+      "Spreadsheet Use"
+    ],
+    "missing": [
+      "Monitoring",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Human Resources Specialists",
+    "hops": 3,
+    "shortest_path": [
+      "Bookkeeping, Accounting, and Auditing Clerks",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Bookkeeping, Accounting, and Auditing Clerks",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Speaking",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Data Accuracy",
+      "Reading Comprehension",
+      "Spreadsheet Use"
+    ],
+    "missing": [
+      "Records Management",
+      "Speaking",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Software Developers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Visualization",
+      "Documentation Tools",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Bookkeeping, Accounting, and Auditing Clerks",
+    "target": "Training and Development Specialists",
+    "hops": 4,
+    "shortest_path": [
+      "Bookkeeping, Accounting, and Auditing Clerks",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Spreadsheet Use",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Computer User Support Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Speaking",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Service Orientation",
+      "Speaking",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Monitoring",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Human Resources Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge",
+      "Speaking",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": 1,
+    "shortest_path": [
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Reading Comprehension",
+      "Statistical Reasoning"
+    ],
+    "missing": [
+      "Speaking",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Records Management",
+      "Speaking",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Software Developers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Programming",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Software Testing",
+      "Systems Analysis",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Data Visualization",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Documentation Tools",
+      "Speaking",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Business Intelligence Analysts",
+    "target": "Training and Development Specialists",
+    "hops": 3,
+    "shortest_path": [
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Mathematics",
+      "Spreadsheet Use",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Business Intelligence Analysts",
+    "hops": 2,
+    "shortest_path": [
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Monitoring",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Human Resources Specialists",
+    "hops": 4,
+    "shortest_path": [
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": 3,
+    "shortest_path": [
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Statistical Reasoning",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Records Management",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Software Developers",
+    "hops": 1,
+    "shortest_path": [
+      "Computer User Support Specialists",
+      "Software Developers"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Programming",
+      "Software Testing",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Data Visualization",
+      "Documentation Tools",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Computer User Support Specialists",
+    "target": "Training and Development Specialists",
+    "hops": 5,
+    "shortest_path": [
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Mathematics",
+      "Spreadsheet Use"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Business Intelligence Analysts",
+    "hops": 3,
+    "shortest_path": [
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Computer User Support Specialists",
+    "hops": 1,
+    "shortest_path": [
+      "Customer Service Representatives",
+      "Computer User Support Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Service Orientation",
+      "Speaking"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Monitoring",
+      "Spreadsheet Use"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Human Resources Specialists",
+    "hops": 1,
+    "shortest_path": [
+      "Customer Service Representatives",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": 4,
+    "shortest_path": [
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Records Management",
+      "Spreadsheet Use"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Software Developers",
+    "hops": 2,
+    "shortest_path": [
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Data Visualization",
+      "Documentation Tools"
+    ]
+  },
+  {
+    "source": "Customer Service Representatives",
+    "target": "Training and Development Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Customer Service Representatives",
+      "Human Resources Specialists",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": 1,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Bookkeeping, Accounting, and Auditing Clerks"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Data Accuracy",
+      "Reading Comprehension",
+      "Spreadsheet Use",
+      "Writing"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Critical Thinking",
+      "Mathematics"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Business Intelligence Analysts",
+    "hops": 1,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Business Intelligence Analysts"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Computer User Support Specialists",
+    "hops": 3,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Speaking",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Customer Service Representatives",
+    "hops": 2,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Service Orientation",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Human Resources Specialists",
+    "hops": 3,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Records Management",
+      "Regulatory Knowledge",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Speaking",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": 1,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Data Accuracy",
+      "Reading Comprehension",
+      "Spreadsheet Use",
+      "Writing"
+    ],
+    "missing": [
+      "Records Management",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Software Developers",
+    "hops": 4,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Critical Thinking",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Data Visualization",
+      "Documentation Tools",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Data Entry Keyers",
+    "target": "Training and Development Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Monitoring",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Active Learning",
+      "Critical Thinking",
+      "Instructional Design",
+      "Learning Strategies",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Mathematics",
+      "Spreadsheet Use"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Business Intelligence Analysts",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Computer User Support Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Service Orientation",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Monitoring",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Records Management",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Software Developers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Data Visualization",
+      "Documentation Tools"
+    ]
+  },
+  {
+    "source": "Human Resources Specialists",
+    "target": "Training and Development Specialists",
+    "hops": 1,
+    "shortest_path": [
+      "Human Resources Specialists",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Mathematics",
+      "Spreadsheet Use"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Business Intelligence Analysts",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Reading Comprehension",
+      "Statistical Reasoning"
+    ],
+    "missing": [
+      "Mathematics",
+      "Programming",
+      "SQL"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Computer User Support Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Service Orientation",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Monitoring",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Human Resources Specialists",
+    "hops": 1,
+    "shortest_path": [
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Records Management",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Software Developers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Data Visualization",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Documentation Tools"
+    ]
+  },
+  {
+    "source": "Market Research Analysts and Marketing Specialists",
+    "target": "Training and Development Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Spreadsheet Use",
+      "Writing"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Critical Thinking",
+      "Mathematics"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Business Intelligence Analysts",
+    "hops": 4,
+    "shortest_path": [
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Computer User Support Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Customer Service Representatives",
+    "hops": 1,
+    "shortest_path": [
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking",
+      "Time Management",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Service Orientation"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ],
+    "missing": [
+      "Monitoring"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Human Resources Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Records Management",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Regulatory Knowledge"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": 5,
+    "shortest_path": [
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Software Developers",
+    "hops": 3,
+    "shortest_path": [
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Critical Thinking",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking",
+      "Writing"
+    ],
+    "missing": [
+      "Critical Thinking",
+      "Data Visualization",
+      "Documentation Tools"
+    ]
+  },
+  {
+    "source": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "target": "Training and Development Specialists",
+    "hops": 1,
+    "shortest_path": [
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Active Learning",
+      "Critical Thinking",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Mathematics",
+      "Spreadsheet Use"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Business Intelligence Analysts",
+    "hops": 1,
+    "shortest_path": [
+      "Software Developers",
+      "Business Intelligence Analysts"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Programming",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Computer User Support Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Speaking",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Service Orientation",
+      "Speaking",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Monitoring",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Human Resources Specialists",
+    "hops": 3,
+    "shortest_path": [
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": 2,
+    "shortest_path": [
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Speaking",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Records Management",
+      "Speaking",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Visualization",
+      "Documentation Tools",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Software Developers",
+    "target": "Training and Development Specialists",
+    "hops": 4,
+    "shortest_path": [
+      "Software Developers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring",
+      "Speaking"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Mathematics",
+      "Spreadsheet Use"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Business Intelligence Analysts",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Computer User Support Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Service Orientation",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Monitoring",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Human Resources Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Records Management",
+      "Spreadsheet Use",
+      "Time Management"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Software Developers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ]
+  },
+  {
+    "source": "Technical Writers",
+    "target": "Training and Development Specialists",
+    "hops": 1,
+    "shortest_path": [
+      "Technical Writers",
+      "Training and Development Specialists"
+    ],
+    "bridge_skills": [
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Active Learning",
+      "Instructional Design",
+      "Learning Strategies",
+      "Monitoring"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Accounting Software",
+      "Data Accuracy",
+      "Mathematics",
+      "Spreadsheet Use",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Business Intelligence Analysts",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Computer User Support Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Systems Analysis",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Customer Service Representatives",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Service Orientation",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Data Entry Keyers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Human Resources Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Records Management",
+      "Regulatory Knowledge",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Market Research Analysts and Marketing Specialists",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Data Analysis",
+      "Data Visualization",
+      "Statistical Reasoning",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Data Accuracy",
+      "Records Management",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Software Developers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension"
+    ],
+    "missing": [
+      "Complex Problem Solving",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis",
+      "Writing"
+    ]
+  },
+  {
+    "source": "Training and Development Specialists",
+    "target": "Technical Writers",
+    "hops": null,
+    "shortest_path": [],
+    "bridge_skills": [
+      "Active Listening",
+      "Critical Thinking",
+      "Reading Comprehension",
+      "Speaking"
+    ],
+    "missing": [
+      "Data Visualization",
+      "Documentation Tools",
+      "Writing"
+    ]
+  }
+]

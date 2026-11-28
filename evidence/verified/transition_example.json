@@ -1,0 +1,200 @@
+[
+  {
+    "target": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+    "missing": [
+      "Records Management",
+      "Speaking"
+    ],
+    "shared": [
+      "Active Listening",
+      "Data Accuracy",
+      "Reading Comprehension",
+      "Spreadsheet Use",
+      "Time Management",
+      "Writing"
+    ],
+    "coverage": 0.75,
+    "hops": 1,
+    "path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+    ]
+  },
+  {
+    "target": "Bookkeeping, Accounting, and Auditing Clerks",
+    "missing": [
+      "Accounting Software",
+      "Critical Thinking",
+      "Mathematics"
+    ],
+    "shared": [
+      "Active Listening",
+      "Data Accuracy",
+      "Reading Comprehension",
+      "Spreadsheet Use",
+      "Writing"
+    ],
+    "coverage": 0.625,
+    "hops": 1,
+    "path": [
+      "Data Entry Keyers",
+      "Bookkeeping, Accounting, and Auditing Clerks"
+    ]
+  },
+  {
+    "target": "Customer Service Representatives",
+    "missing": [
+      "Critical Thinking",
+      "Service Orientation",
+      "Speaking"
+    ],
+    "shared": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Time Management",
+      "Writing"
+    ],
+    "coverage": 0.5714285714285714,
+    "hops": 2,
+    "path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives"
+    ]
+  },
+  {
+    "target": "Human Resources Specialists",
+    "missing": [
+      "Critical Thinking",
+      "Records Management",
+      "Regulatory Knowledge",
+      "Speaking"
+    ],
+    "shared": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "coverage": 0.42857142857142855,
+    "hops": 3,
+    "path": [
+      "Data Entry Keyers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists",
+      "Human Resources Specialists"
+    ]
+  },
+  {
+    "target": "Market Research Analysts and Marketing Specialists",
+    "missing": [
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Speaking",
+      "Statistical Reasoning"
+    ],
+    "shared": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "coverage": 0.375,
+    "hops": 2,
+    "path": [
+      "Data Entry Keyers",
+      "Business Intelligence Analysts",
+      "Market Research Analysts and Marketing Specialists"
+    ]
+  },
+  {
+    "target": "Training and Development Specialists",
+    "missing": [
+      "Active Learning",
+      "Critical Thinking",
+      "Instructional Design",
+      "Learning Strategies",
+      "Speaking"
+    ],
+    "shared": [
+      "Active Listening",
+      "Monitoring",
+      "Reading Comprehension"
+    ],
+    "coverage": 0.375,
+    "hops": 2,
+    "path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Training and Development Specialists"
+    ]
+  },
+  {
+    "target": "Software Developers",
+    "missing": [
+      "Complex Problem Solving",
+      "Critical Thinking",
+      "Programming",
+      "Software Testing",
+      "Systems Analysis"
+    ],
+    "shared": [
+      "Active Listening",
+      "Reading Comprehension",
+      "Writing"
+    ],
+    "coverage": 0.375,
+    "hops": 4,
+    "path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists",
+      "Software Developers"
+    ]
+  },
+  {
+    "target": "Computer User Support Specialists",
+    "missing": [
+      "Critical Thinking",
+      "Hardware Maintenance",
+      "Service Orientation",
+      "Speaking",
+      "Systems Analysis",
+      "Troubleshooting"
+    ],
+    "shared": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "coverage": 0.25,
+    "hops": 3,
+    "path": [
+      "Data Entry Keyers",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Customer Service Representatives",
+      "Computer User Support Specialists"
+    ]
+  },
+  {
+    "target": "Business Intelligence Analysts",
+    "missing": [
+      "Critical Thinking",
+      "Data Analysis",
+      "Data Visualization",
+      "Mathematics",
+      "Programming",
+      "SQL",
+      "Statistical Reasoning"
+    ],
+    "shared": [
+      "Active Listening",
+      "Reading Comprehension"
+    ],
+    "coverage": 0.2222222222222222,
+    "hops": 1,
+    "path": [
+      "Data Entry Keyers",
+      "Business Intelligence Analysts"
+    ]
+  }
+]
