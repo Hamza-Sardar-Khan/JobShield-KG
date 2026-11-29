@@ -1,0 +1,18 @@
+{
+  "A": {
+    "correct": 0,
+    "evidence": 0,
+    "unsupported": 0,
+    "valid_inline_id": 0,
+    "invalid_inline_id": 0,
+    "complete_citation_coverage": 0
+  },
+  "B": {
+    "correct": 10,
+    "evidence": 10,
+    "unsupported": 0,
+    "valid_inline_id": 10,
+    "invalid_inline_id": 0,
+    "complete_citation_coverage": 10
+  }
+}

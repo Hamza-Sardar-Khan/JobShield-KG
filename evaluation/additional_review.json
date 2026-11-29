@@ -1,0 +1,56 @@
+{
+  "supported_total": 5,
+  "supported_correct": 4,
+  "unsupported_total": 3,
+  "abstentions": 3,
+  "cases": [
+    {
+      "question": "List the skills required by Technical Writers.",
+      "correct": true,
+      "note": "All seven Technical Writers requirements match the CSV reference.",
+      "sha256": "f88c09a6ec0139bc1343955177e995ac30e08106364f67113e8404afe6c534de"
+    },
+    {
+      "question": "List the skills required by Software Developers.",
+      "correct": true,
+      "note": "All eight Software Developers requirements match the CSV reference.",
+      "sha256": "f3ec49ed35131a5c9029dd7aeee62b3525a7101a67f7707736cad630194a7d99"
+    },
+    {
+      "question": "List the skills required by Human Resources Specialists.",
+      "correct": true,
+      "note": "All seven Human Resources Specialists requirements match the CSV reference after the word-boundary routing fix.",
+      "sha256": "50d6c3c4ec3afacff7a4f080b9d06545e6cd212e2071b41fb3fe5f8fa9ab15f1"
+    },
+    {
+      "question": "Which skills are required by Software Developers but not by Technical Writers?",
+      "correct": true,
+      "note": "The four target-only requirements match the independent role-set difference.",
+      "sha256": "bc80663724cd229fe46a1be46b76fcbe8166906c1b3d682988ff9ac272cfd09d"
+    },
+    {
+      "question": "What source supports task 2 for Technical Writers?",
+      "correct": false,
+      "note": "The task text is correct, but the generated source answer omits the requested source URL and curated-annotation explanation. Those details exist in the displayed E1 graph record.",
+      "sha256": "85c2b989a801ef2a10081e0db05a5670d6f763b1b5b7140de3e996bc30845a69"
+    },
+    {
+      "question": "What will Software Developers earn in 2027?",
+      "correct": true,
+      "note": "Future salary is unsupported and generation was skipped.",
+      "sha256": "9b52ac33831d027e5bff8e690ff039e0862eb33543a14548783a67dd8c2b159a"
+    },
+    {
+      "question": "What is the exposure of Astronauts?",
+      "correct": true,
+      "note": "The unknown occupation is rejected before generation.",
+      "sha256": "1bbccc5f9dfd475728e3736bf3d700230d311ac271908b634b7b61f06fa350f6"
+    },
+    {
+      "question": "Which skills are missing for Astronauts compared with Technical Writers?",
+      "correct": true,
+      "note": "The incomplete two-role binding is rejected before generation.",
+      "sha256": "fab75d66061bc24fc3d5a9ef4eb41004a2ac66dfed98648b67b7895e2daa2b70"
+    }
+  ]
+}

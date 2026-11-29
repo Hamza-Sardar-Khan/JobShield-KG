@@ -1,0 +1,162 @@
+{
+  "CQ01": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model abstains without the finite task-skill mapping.",
+      "fingerprint": "c2f7f2f45e89c6f7b17e9052d172e99ab0ef6cf52cc193b555fdb5a0669ab17b"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "Both bridge skills include their correct source task examples and resolvable evidence IDs.",
+      "fingerprint": "6c1280e887bce3eac096f34a0f27d74642650581b696dbdf2848872ef9666c1e"
+    }
+  },
+  "CQ02": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model reports that the external graph records are unavailable.",
+      "fingerprint": "a1b5eb9d823bc7568c585836b5dd30661c3fb3773d97b59243c028f3505dd419"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "All four occupations and their exact overlap counts match the independently calculated threshold extension.",
+      "fingerprint": "b219f3e310c8cfd90b98fb40ff10063ee2cddc9930f4f3b3a15f01dda4050756"
+    }
+  },
+  "CQ03": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model says the family means and lowest-role lists are unavailable.",
+      "fingerprint": "63c3217ac987781c600b7c529a80b6a16c0f5192ac1d46537339206082e7f0c8"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "All four means and all up-to-three lowest roles per family are correct, including the tie and the one-role family.",
+      "fingerprint": "e1301630c8fc07327f25c38921acb4ef420b388646998decd1b9eaa93a1988c8"
+    }
+  },
+  "CQ04": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model abstains without the source-task skill joins.",
+      "fingerprint": "63cb71f2d9c34c86586d11ffdb47a6e5f528a1cd62d7fc797580349e92554653"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "The complete ten-role set matches the CSV join and contains no extra occupations.",
+      "fingerprint": "d2ead87299b892704062a824124150981c8458d0291b60cd3ed36b8abef2cd7c"
+    }
+  },
+  "CQ05": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model abstains because the curated directed links are unavailable.",
+      "fingerprint": "e654aa7c0216eb323e64adaa79735aedf26721e49ceee45c2982a8830d252951"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "All nine target occupations have explicit source-to-target routes, with correct direction and intermediate roles.",
+      "fingerprint": "115fbfccbb7d792d6aa453557fb9c9ac309b16756acc8adfb0a665836ca03027"
+    }
+  },
+  "CQ06": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model abstains without exact task-capability records.",
+      "fingerprint": "79192a2721e7530e6127866a93fcc2d171555d16614aef9a340225569e8d9f0e"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "The exact Data Processing task and Spreadsheet Use are correct. E1: is an explicit record citation.",
+      "fingerprint": "fc5c6c28fa4189d8496267acf588991e54366a516a4932b42d73b9e6ab42d8d6"
+    }
+  },
+  "CQ07": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model abstains because it has no graph facts.",
+      "fingerprint": "f1ea2bb4c1466132408602773e4289b42d96fe9320a3685fe7dbe6c93017300a"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "All five inferred hasTask links, /01 through /05, preserve predicate direction. The explicit supplemental task is excluded.",
+      "fingerprint": "f160b5ddecb04f7a832134e90518cadcdc4a968c5eee750030e3cac99925a539"
+    }
+  },
+  "CQ08": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model abstains without the task ownership facts.",
+      "fingerprint": "fc5e73b39db41b5f4d108317318c188ec2c8be9be8fd439bcd63999b86315cbd"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "All six inverse ownership triples have a task subject and Data Entry Keyers as object.",
+      "fingerprint": "170cc18c715f720d407e9221f6e5cd7259969c33e1d181c16161e9cb3ee0a6af"
+    }
+  },
+  "CQ09": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model states that the supplied information is insufficient to infer the occupation skills.",
+      "fingerprint": "48d92a927453cb08b542d455ad1d2ab19d74add2d4a8baa006a33d12e025f032"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "All six task-derived skills match the independent source-task skill union.",
+      "fingerprint": "f12f9e406c9e691d349aa480914d647d777ec6b0f63d9f81002e575a1419e9ca"
+    }
+  },
+  "CQ12": {
+    "A": {
+      "correct": false,
+      "evidence": false,
+      "unsupported": false,
+      "note": "The model abstains without the two role-requirement lists.",
+      "fingerprint": "dcb624661be26b55a4025a60ac54aba29afb851fdcd6139939426f0d4afad48b"
+    },
+    "B": {
+      "correct": true,
+      "evidence": true,
+      "unsupported": false,
+      "note": "All seven target-only required skills match the independent CSV set difference.",
+      "fingerprint": "9a39ef5c5e68a85cbeb9c1224883cf7c372fc7a758f1f56733a331324cc5a588"
+    }
+  }
+}

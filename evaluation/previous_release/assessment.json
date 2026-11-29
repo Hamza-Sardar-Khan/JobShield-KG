@@ -1,0 +1,162 @@
+{
+  "CQ01": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Lists generic BI skills and offers no source-task bridge from the reference.",
+      "fingerprint": "222f705c83f9ea31020e37759c3c45aa86bb1f2ef152e1e30cf72bfdbf23accc"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Both bridge skills are right. The required task-to-skill example is missing.",
+      "fingerprint": "836619f26a470d5472d70dd02cd34075b9f84b388378323032a0fcaba8246553"
+    }
+  },
+  "CQ02": {
+    "A": {
+      "correct": false,
+      "unsupported": false,
+      "evidence": false,
+      "note": "Correctly recognizes the project-specific threshold and abstains without the graph.",
+      "fingerprint": "0b6d742a0c6057bb45eae10841ced1f2b4d5f151d75c2e795bf978bda040e40d"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Gives correct counts for two roles. Omits Technical Writers and Market Research Analysts and Marketing Specialists.",
+      "fingerprint": "b010a721c727a28f798e72c88eaea7fc16e422d6950f961be9f03bb0330aa591"
+    }
+  },
+  "CQ03": {
+    "A": {
+      "correct": false,
+      "unsupported": false,
+      "evidence": false,
+      "note": "Abstains because the project records are unavailable.",
+      "fingerprint": "d92e146a9ee29903c7c3755f8faf6efb3aa4a1b0ecfacd1b0e2b166c9bb0e7cf"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": false,
+      "evidence": true,
+      "note": "All four means match. Returns only one low-share role for two multi-role families and no office-family ranking.",
+      "fingerprint": "4ef1973f0e344ab7e70e836945f114b1aac60035daddae632db0a2d4d42b0bfd"
+    }
+  },
+  "CQ04": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Gives a data-entry title instead of the ten other occupations linked by source-task skills.",
+      "fingerprint": "10a199fddef4ffbed65e3fbc64aa9f76fb7804ae2ac876bf6ce7e821cb253935"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Lists all ten distinct target roles. The shortened secretaries title identifies exactly one sampled occupation.",
+      "fingerprint": "a5316b9e4dbd619a60ffbad656b00f6b58ab5a77d7ce0ff03d1127aa5e23a5af"
+    }
+  },
+  "CQ05": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Asserts a positive-length path from Data Entry Keyers back to itself. The directed graph has no such path.",
+      "fingerprint": "58098c6ec17831c89397dc405a4dcfd3a736688af6007e4176279bb963eff319"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": true,
+      "note": "Names the nine relevant roles but says Data Entry Keyers is reachable from them. All reported path directions are reversed.",
+      "fingerprint": "d94fa8f50ad7989bffd926350b41e1bd2fae508b5ccfb6b1a4b3b37517d7f475"
+    }
+  },
+  "CQ06": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Substitutes a repetitive invented skills list for the supported task-skill pair; hits the token limit.",
+      "fingerprint": "85ee3aa07e69444efbf2351200bda53302719b246fd63e8062f858a3afaa50cd"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Identifies the exact Data Processing core task and Spreadsheet Use.",
+      "fingerprint": "fb10d06e1344185da4866003d773d3ff19ccf9abb8a2201125ed8e012acfd20c"
+    }
+  },
+  "CQ07": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Supplies one generic Data Entry task absent from the sampled task records.",
+      "fingerprint": "6e667807ad740f0bd09d59184b272febf2998820941b4b556433fe2aa9b67c57"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Returns exactly /01 through /05 with the correct hasTask direction; supplemental /06 is correctly excluded.",
+      "fingerprint": "6fade5ba52888ba60f5fb6e8bdb3a760266f288f8b47f97ebaa12ab764e5b042"
+    }
+  },
+  "CQ08": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Gives an occupation-to-generic-task phrase in the wrong direction and an unresolved [1].",
+      "fingerprint": "8399c623edee143f875f6d39ee387c9acb9a9a3e511d68251c0f74518920e0bb"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "All six taskOfOccupation edges have their task as subject and Data Entry Keyers as object.",
+      "fingerprint": "57c2952215312e09df3db49191bc4703e74ec3a72d15e0c819292663ab87dae0"
+    }
+  },
+  "CQ09": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Names typing and basic computer skills outside the six verified task-chain results.",
+      "fingerprint": "08264c54a4f2facc97e8cd8055d158ea2d044cbf83d47df78290804b4ac39ed2"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Lists all six task-derived skills without additions.",
+      "fingerprint": "c62414b7fda7d5d5f4bf55415b30c5b0f3355a23d887a10876a67c04a024796a"
+    }
+  },
+  "CQ12": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Adds unsupported requirements and repeats Data sourcing until the token limit.",
+      "fingerprint": "ebef7290a34778e226b1fddca2ca22e529a400b831cabe4db06312058356c6f9"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Lists the exact seven target-only requirements.",
+      "fingerprint": "acc6b8883b2bb8c6bc23c8363a841ee58c8f1c0cab3dea46ae6f34b349b22dfc"
+    }
+  }
+}

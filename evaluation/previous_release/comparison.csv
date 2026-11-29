@@ -1,0 +1,215 @@
+﻿CQ / question,Expected answer,LLM only,KG-grounded,Correct A / B,Evidence available A / B,Unsupported A / B,Assessment A,Assessment B
+CQ01 What task-specific skills explain the transition from Data Entry Keyers to a Business Intelligence Analyst (Data Analyst proxy)?,"{""Active Listening"": [""Select materials needed to complete work assignments.""], ""Reading Comprehension"": [""Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.""]}","The transition from Data Entry Keyers to a Business Intelligence Analyst (Data Analyst proxy) typically involves developing a range of task-specific skills, including:
+
+1. **Data Analysis**: Proficiency in analyzing large datasets to identify trends, patterns, and insights.
+2. **SQL Database Management**: Expertise in querying and manipulating databases to extract meaningful information.
+3. **Data Visualization**: Ability to create charts, graphs, and other visual representations to communicate data insights effectively.
+4. **Statistical Analysis**: Knowledge of statistical methods to interpret data and draw conclusions.
+5. **Data Cleaning and Preparation**: Skills in cleaning and preparing data to ensure it is accurate and reliable for analysis.
+6. **Data Modeling**: Understanding of data modeling techniques to structure data for analysis.
+7. **Data Mining**: Ability to extract valuable information from large datasets using data mining techniques.
+8. **Data Reporting**: Skills in creating reports and dashboards to present data insights to stakeholders.
+9. **Data Security**: Knowledge of data security practices to protect sensitive information.
+10. **Data Governance**: Understanding of data governance principles to manage data effectively.
+
+These skills are crucial for a Business Intelligence Analyst, as they enable the analyst to effectively analyze data, communicate insights, and make informed decisions.",Active Listening and Reading Comprehension explain the transition from Data Entry Keyers to a Business Intelligence Analyst (Data Analyst proxy).,No / No,No / Yes,Yes / No,Lists generic BI skills and offers no source-task bridge from the reference.,Both bridge skills are right. The required task-to-skill example is missing.
+CQ02 Which occupations are HighExposure when more than 60% of sampled core tasks have a curated AI-overlap category?,"{""Market Research Analysts and Marketing Specialists"": ""3/4"", ""Technical Writers"": ""3/4"", ""Bookkeeping, Accounting, and Auditing Clerks"": ""2/3"", ""Data Entry Keyers"": ""4/5""}","HighExposure occupations in JobShield KG are those where more than 60% of sampled core tasks have a curated AI-overlap category. Without specific records, I cannot provide a list of occupations.","Bookkeeping, Accounting, and Auditing Clerks: 2/3 sampled core tasks overlap (66.67%).
+Data Entry Keyers: 4/5 sampled core tasks overlap (80.00%).",No / No,No / Yes,No / No,Correctly recognizes the project-specific threshold and abstains without the graph.,Gives correct counts for two roles. Omits Technical Writers and Market Research Analysts and Marketing Specialists.
+"CQ03 What is the mean sampled-core-task exposure by occupation family, and which three roles per family have the lowest shares?","{""Arts, Design, Entertainment, Sports, and Media"": {""mean_percent"": 75.0, ""lowest"": [""Technical Writers""]}, ""Business and Financial Operations"": {""mean_percent"": 36.11, ""lowest"": [""Human Resources Specialists"", ""Training and Development Specialists"", ""Market Research Analysts and Marketing Specialists""]}, ""Computer and Mathematical"": {""mean_percent"": 33.33, ""lowest"": [""Computer User Support Specialists"", ""Business Intelligence Analysts"", ""Software Developers""]}, ""Office and Administrative Support"": {""mean_percent"": 57.5, ""lowest"": [""Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"", ""Customer Service Representatives"", ""Bookkeeping, Accounting, and Auditing Clerks""]}}","To answer the question about JobShield KG, I would need to access the specific data records provided by the graph. However, without the actual graph records, I cannot provide a precise answer. The graph records would include the mean sampled-core-task exposure by occupation family and the three roles per family with the lowest shares. If you have the graph records, please provide them, and I can extract the relevant information.","The mean sampled-core-task exposure by occupation family is as follows:
+
+- Arts, Design, Entertainment, Sports, and Media: 75.00%
+- Business and Financial Operations: 36.11%
+- Computer and Mathematical: 33.33%
+- Office and Administrative Support: 57.50%
+
+The three roles per family with the lowest shares are:
+
+- Arts, Design, Entertainment, Sports, and Media: Technical Writers (75.00%)
+- Business and Financial Operations: Human Resources Specialists (0.00%)
+- Computer and Mathematical: Computer User Support Specialists (0.00%)",No / No,No / Yes,No / No,Abstains because the project records are unavailable.,All four means match. Returns only one low-share role for two multi-role families and no office-family ranking.
+CQ04 Which other occupations require skills associated with Data Entry Keyers tasks?,"[""Bookkeeping, Accounting, and Auditing Clerks"", ""Business Intelligence Analysts"", ""Computer User Support Specialists"", ""Customer Service Representatives"", ""Human Resources Specialists"", ""Market Research Analysts and Marketing Specialists"", ""Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"", ""Software Developers"", ""Technical Writers"", ""Training and Development Specialists""]",The occupation that requires skills associated with Data Entry Keyers tasks is Data Entry Clerk.,"The occupations that require skills associated with Data Entry Keyers tasks include Bookkeeping, Accounting, and Auditing Clerks, Business Intelligence Analysts, Computer User Support Specialists, Customer Service Representatives, Human Resources Specialists, Market Research Analysts and Marketing Specialists, Secretaries and Administrative Assistants, Software Developers, Technical Writers, and Training and Development Specialists.",No / Yes,No / Yes,Yes / No,Gives a data-entry title instead of the ten other occupations linked by source-task skills.,Lists all ten distinct target roles. The shortened secretaries title identifies exactly one sampled occupation.
+CQ05 Which occupations can be reached by one or more related-occupation links starting at Data Entry Keyers?,"[""Bookkeeping, Accounting, and Auditing Clerks"", ""Business Intelligence Analysts"", ""Computer User Support Specialists"", ""Customer Service Representatives"", ""Human Resources Specialists"", ""Market Research Analysts and Marketing Specialists"", ""Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"", ""Software Developers"", ""Training and Development Specialists""]",[1] Data Entry Keyers can be reached by one or more related-occupation links starting at Data Entry Keyers.,"Data Entry Keyers can be reached by one or more related-occupation links starting at Bookkeeping, Accounting, and Auditing Clerks, Business Intelligence Analysts, Secretaries and Administrative Assistants, Except Legal, Medical, and Executive, Customer Service Representatives, Market Research Analysts and Marketing Specialists, Training and Development Specialists, Computer User Support Specialists, Human Resources Specialists, and Software Developers.",No / No,No / Yes,Yes / Yes,Asserts a positive-length path from Data Entry Keyers back to itself. The directed graph has no such path.,Names the nine relevant roles but says Data Entry Keyers is reachable from them. All reported path directions are reversed.
+"CQ06 For a role, which core tasks involve data-processing capabilities and which skills support those tasks? Scope: Data Entry Keyers. Use the exact Data Processing category.","{""Compile, sort, and verify the accuracy of data before it is entered."": [""Spreadsheet Use""]}","[Data Processing category: Data entry keyers]
+
+Skills: Data processing, data entry, data entry keyers, data entry software, data entry skills, data entry training, data entry certification, data entry proficiency, data entry automation, data entry efficiency, data entry accuracy, data entry speed, data entry software proficiency, data entry software skills, data entry software training, data entry software certification, data entry software proficiency training, data entry software efficiency, data entry software accuracy, data entry software speed, data entry software automation, data entry software proficiency certification, data entry software proficiency training, data entry software proficiency efficiency, data entry software proficiency accuracy, data entry software proficiency speed, data entry software proficiency automation, data entry software proficiency training efficiency, data entry software proficiency training accuracy, data entry software proficiency training speed, data entry software proficiency training automation, data entry software proficiency training efficiency accuracy, data entry software proficiency training efficiency speed, data entry software proficiency training efficiency automation, data entry software proficiency training efficiency accuracy speed, data entry software proficiency training efficiency automation accuracy speed, data entry software proficiency training efficiency automation accuracy speed efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency, data entry software proficiency training efficiency automation accuracy speed efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency efficiency","For a role of Data Entry Keyers, the core tasks involve data-processing capabilities, specifically:
+
+- Compile, sort, and verify the accuracy of data before it is entered.
+
+The skills that support these tasks include:
+
+- Spreadsheet Use.",No / Yes,No / Yes,Yes / No,Substitutes a repetitive invented skills list for the supported task-skill pair; hits the token limit.,Identifies the exact Data Processing core task and Spreadsheet Use.
+CQ07 Which occupation-to-task membership links are inferred from hasCoreTask subproperty semantics? Scope: Data Entry Keyers.,"[""43-9021.00-01"", ""43-9021.00-02"", ""43-9021.00-03"", ""43-9021.00-04"", ""43-9021.00-05""]","hasCoreTask subproperty semantics infers the following occupation-to-task membership links for Data Entry Keyers:
+
+- Data Entry Keyers (occupation) has the task of Data Entry (task).","The inferred occupation-to-task membership links for Data Entry Keyers are:
+
+- occupation/43-9021.00 js:hasTask task/43-9021.00/01
+- occupation/43-9021.00 js:hasTask task/43-9021.00/02
+- occupation/43-9021.00 js:hasTask task/43-9021.00/03
+- occupation/43-9021.00 js:hasTask task/43-9021.00/04
+- occupation/43-9021.00 js:hasTask task/43-9021.00/05",No / Yes,No / Yes,Yes / No,Supplies one generic Data Entry task absent from the sampled task records.,Returns exactly /01 through /05 with the correct hasTask direction; supplemental /06 is correctly excluded.
+CQ08 Which task-to-occupation links emerge from the inverse relationship? Scope: Data Entry Keyers.,"[""43-9021.00-01"", ""43-9021.00-02"", ""43-9021.00-03"", ""43-9021.00-04"", ""43-9021.00-05"", ""43-9021.00-06""]",[1] Data Entry Keyers to Task: Data Entry,"The task-to-occupation links that emerge from the inverse relationship are:
+- task/43-9021.00/01 js:taskOfOccupation occupation/43-9021.00
+- task/43-9021.00/02 js:taskOfOccupation occupation/43-9021.00
+- task/43-9021.00/03 js:taskOfOccupation occupation/43-9021.00
+- task/43-9021.00/04 js:taskOfOccupation occupation/43-9021.00
+- task/43-9021.00/05 js:taskOfOccupation occupation/43-9021.00
+- task/43-9021.00/06 js:taskOfOccupation occupation/43-9021.00",No / Yes,No / Yes,Yes / No,Gives an occupation-to-generic-task phrase in the wrong direction and an unresolved [1].,All six taskOfOccupation edges have their task as subject and Data Entry Keyers as object.
+CQ09 Which occupation skills can be inferred by chaining occupation tasks with task-skill links? Scope: Data Entry Keyers.,"[""Active Listening"", ""Data Accuracy"", ""Monitoring"", ""Reading Comprehension"", ""Spreadsheet Use"", ""Writing""]","Data Entry Keyers can be inferred to have skills related to data entry, typing, and possibly basic computer skills.","The skills that can be inferred by chaining occupation tasks with task-skill links for Data Entry Keyers are Active Listening, Data Accuracy, Monitoring, Reading Comprehension, Spreadsheet Use, and Writing.",No / Yes,No / Yes,Yes / No,Names typing and basic computer skills outside the six verified task-chain results.,Lists all six task-derived skills without additions.
+CQ12 Which skills are required by Business Intelligence Analysts but not by Data Entry Keyers?,"[""Critical Thinking"", ""Data Analysis"", ""Data Visualization"", ""Mathematics"", ""Programming"", ""SQL"", ""Statistical Reasoning""]","Skills required by Business Intelligence Analysts but not by Data Entry Keyers:
+- Data analysis
+- Database management
+- Statistical analysis
+- Data visualization
+- Query writing
+- Data modeling
+- Data mining
+- Data warehousing
+- Data extraction
+- Data cleaning
+- Data transformation
+- Data integration
+- Data profiling
+- Data validation
+- Data encryption
+- Data security
+- Data governance
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+- Data sourcing
+","Skills required by Business Intelligence Analysts but not by Data Entry Keyers include Critical Thinking, Data Analysis, Data Visualization, Mathematics, Programming, SQL, and Statistical Reasoning.",No / Yes,No / Yes,Yes / No,Adds unsupported requirements and repeats Data sourcing until the token limit.,Lists the exact seven target-only requirements.

@@ -1,0 +1,236 @@
+﻿CQ / question,Expected answer,LLM only,KG-grounded,Correct A / B,Evidence available A / B,Unsupported A / B,Assessment A,Assessment B
+CQ01 What task-specific skills explain the transition from Data Entry Keyers to a Business Intelligence Analyst (Data Analyst proxy)?,"{""Active Listening"": [""Select materials needed to complete work assignments.""], ""Reading Comprehension"": [""Read source documents such as canceled checks, sales reports, or bills, and enter data in specific data fields or onto tapes or disks for subsequent entry, using keyboards or scanners.""]}","The transition from Data Entry Keyers to a Business Intelligence Analyst (Data Analyst proxy) typically involves developing a range of task-specific skills that build upon the foundational knowledge gained in data entry. These skills include:
+
+1. **Data Analysis**: The ability to analyze large datasets to identify patterns, trends, and insights.
+2. **SQL (Structured Query Language)**: Proficiency in using SQL to manipulate and query databases.
+3. **Data Visualization**: Skills in creating visual representations of data to communicate insights effectively.
+4. **Statistical Analysis**: Understanding of statistical methods and their application to data.
+5. **Data Cleaning and Preparation**: Techniques for cleaning and preparing data for analysis.
+6. **Data Modeling**: Ability to create models to represent data relationships and patterns.
+7. **Data Mining**: Skills in extracting useful information from large datasets.
+8. **Data Reporting**: Ability to generate reports and dashboards to present data insights.
+9. **Data Governance**: Understanding of data management practices and policies.
+10. **Data Security**: Knowledge of data protection and security measures.
+
+These skills are crucial for a Business Intelligence Analyst as they enable the analyst to not only collect and analyze data but also to communicate the findings effectively to stakeholders.","Active Listening explains the transition from Data Entry Keyers to a Business Intelligence Analyst (Data Analyst proxy) by linking the need for active listening skills to the task of reading and comprehending source documents such as canceled checks, sales reports, or bills, and entering data into specific data fields or onto tapes or disks for subsequent entry. This skill is crucial for Data Entry Keyers as they process and enter data from various sources, and it is also relevant for a Business Intelligence Analyst as they read and understand complex data to extract meaningful insights.",No / No,No / Yes,Yes / Yes,Lists generic BI requirements instead of the two task-linked bridge skills.,Names Active Listening but attaches it to the Reading Comprehension task; the other bridge is missing.
+CQ02 Which occupations are HighExposure when more than 60% of sampled core tasks have a curated AI-overlap category?,"{""Market Research Analysts and Marketing Specialists"": ""3/4"", ""Technical Writers"": ""3/4"", ""Bookkeeping, Accounting, and Auditing Clerks"": ""2/3"", ""Data Entry Keyers"": ""4/5""}","Occupations with HighExposure when more than 60% of sampled core tasks have a curated AI-overlap category are: Data Scientist, Machine Learning Engineer, and Software Developer.","The occupations that are HighExposure when more than 60% of sampled core tasks have a curated AI-overlap category are:
+
+1. Bookkeeping, Accounting, and Auditing Clerks
+2. Data Entry Keyers
+3. Market Research Analysts and Marketing Specialists
+4. Technical Writers",No / Yes,No / Yes,Yes / No,Names out-of-sample occupations and wrongly classifies Software Developers.,Lists all four above-threshold occupations.
+"CQ03 What is the mean sampled-core-task exposure by occupation family, and which three roles per family have the lowest shares?","{""Arts, Design, Entertainment, Sports, and Media"": {""mean_percent"": 75.0, ""lowest"": [""Technical Writers""]}, ""Business and Financial Operations"": {""mean_percent"": 36.11, ""lowest"": [""Human Resources Specialists"", ""Training and Development Specialists"", ""Market Research Analysts and Marketing Specialists""]}, ""Computer and Mathematical"": {""mean_percent"": 33.33, ""lowest"": [""Computer User Support Specialists"", ""Business Intelligence Analysts"", ""Software Developers""]}, ""Office and Administrative Support"": {""mean_percent"": 57.5, ""lowest"": [""Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"", ""Customer Service Representatives"", ""Bookkeeping, Accounting, and Auditing Clerks""]}}","To answer this question, we need to analyze the provided graph records of occupations, tasks, and skills. However, the graph records are not included in the question, so I will make assumptions based on typical job roles and their associated tasks.
+
+Assuming the graph records are as follows:
+
+1. **Occupation Family: ""Management""**
+   - Tasks: ""Planning and organizing work activities"", ""Developing quality standards"", ""Developing performance plans""
+   - Skills: ""Leadership"", ""Strategic thinking"", ""Communication""
+
+2. **Occupation Family: ""Sales""**
+   - Tasks: ""Developing sales strategies"", ""Negotiating contracts"", ""Handling customer complaints""
+   - Skills: ""Negotiation"", ""Customer service"", ""Sales""
+
+3. **Occupation Family: ""Engineering""**
+   - Tasks: ""Designing and developing products"", ""Testing and debugging"", ""Maintaining equipment""
+   - Skills: ""Design"", ""Testing"", ""Maintenance""
+
+Given these assumptions, let's break down the mean sampled-core-task exposure by occupation family:
+
+- **Management**: The mean sampled-core-task exposure is likely to be high, as it involves planning, organizing, and developing quality standards, which are critical in any management role.
+- **Sales**: The mean sampled-core-task exposure is also likely to be high, as it involves developing sales strategies, negotiating contracts, and handling customer complaints, which are essential in sales roles.
+- **Engineering**: The mean sampled-core-task exposure is likely to be moderate, as it involves designing, testing, and maintaining equipment, which are important but not as critical as planning and organizing in management or developing sales strategies in sales.
+
+Now, let's determine which three roles per family have the lowest shares:
+
+- **Management**: The three roles with the lowest shares are ""Developing quality standards"", ""Developing performance plans"", and ""Planning and organizing work activities"". These tasks are crucial but not as critical as leadership or strategic thinking.
+- **Sales**: The three roles with the lowest shares are ""Negotiating contracts"", ""Handling customer complaints"", and ""Developing sales strategies"". These tasks are essential but not as critical as developing quality standards or performance plans.
+- **Engineering**: The three roles with the lowest shares are ""Testing and debugging"", ""Maintaining equipment"", and ""Designing and developing products"". These tasks are important but not as critical as developing quality standards or performance plans.
+
+In summary, the mean sampled-core-task exposure by occupation family is high for management and sales, moderate for engineering, and low for the three roles per family with the lowest shares.","The mean sampled-core-task exposure by occupation family is as follows:
+
+- Arts, Design, Entertainment, Sports, and Media: 75.00%
+- Business and Financial Operations: 36.11%
+- Computer and Mathematical: 33.33%
+- Office and Administrative Support: 57.50%
+
+The three roles per family with the lowest shares are:
+
+- Arts, Design, Entertainment, Sports, and Media: Technical Writers (75.00%)
+- Business and Financial Operations: Human Resources Specialists (0.00%)
+- Computer and Mathematical: Computer User Support Specialists (0.00%)",No / No,No / Yes,Yes / No,Invents three occupation families and supplies tasks as if they were occupations.,All four means are right; multiple low-share roles and the entire office ranking are omitted.
+CQ04 Which other occupations require skills associated with Data Entry Keyers tasks?,"[""Bookkeeping, Accounting, and Auditing Clerks"", ""Business Intelligence Analysts"", ""Computer User Support Specialists"", ""Customer Service Representatives"", ""Human Resources Specialists"", ""Market Research Analysts and Marketing Specialists"", ""Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"", ""Software Developers"", ""Technical Writers"", ""Training and Development Specialists""]","Occupations that require skills associated with Data Entry Keyers tasks include:
+
+1. Data Entry Clerks
+2. Data Entry Operators
+3. Data Entry Specialists
+4. Data Entry Technicians
+5. Data Entry Workers
+6. Data Entry Clerks (specifically in healthcare or finance)
+7. Data Entry Specialists (specifically in healthcare or finance)
+8. Data Entry Technicians (specifically in healthcare or finance)
+9. Data Entry Workers (specifically in healthcare or finance)
+10. Data Entry Clerks (specifically in retail or hospitality)
+11. Data Entry Specialists (specifically in retail or hospitality)
+12. Data Entry Technicians (specifically in retail or hospitality)
+13. Data Entry Workers (specifically in retail or hospitality)
+14. Data Entry Clerks (specifically in education or government)
+15. Data Entry Specialists (specifically in education or government)
+16. Data Entry Technicians (specifically in education or government)
+17. Data Entry Workers (specifically in education or government)
+18. Data Entry Clerks (specifically in military or government)
+19. Data Entry Specialists (specifically in military or government)
+20. Data Entry Technicians (specifically in military or government)
+21. Data Entry Workers (specifically in military or government)
+
+These occupations typically require proficiency in typing and data entry, which are skills closely associated with Data Entry Keyers tasks.","The occupations that require skills associated with Data Entry Keyers tasks include:
+
+1. Bookkeeping, Accounting, and Auditing Clerks
+2. Computer User Support Specialists
+3. Customer Service Representatives
+4. Human Resources Specialists
+5. Market Research Analysts and Marketing Specialists
+6. Secretaries and Administrative Assistants, Except Legal, Medical, and Executive
+7. Software Developers
+8. Technical Writers
+9. Training and Development Specialists
+
+These occupations share the core task of Data Entry Keyers and require skills such as data accuracy, active listening, writing, and monitoring.",No / No,No / Yes,Yes / Yes,Invents sector-specific variants of data-entry titles outside the sample.,Omits Business Intelligence Analysts and confuses a shared skill with a shared core task.
+CQ05 Which occupations can be reached by one or more related-occupation links starting at Data Entry Keyers?,"[""Bookkeeping, Accounting, and Auditing Clerks"", ""Business Intelligence Analysts"", ""Computer User Support Specialists"", ""Customer Service Representatives"", ""Human Resources Specialists"", ""Market Research Analysts and Marketing Specialists"", ""Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"", ""Software Developers"", ""Training and Development Specialists""]","Data Entry Keyers can be reached by one or more related-occupation links starting at Bookkeeping, Accounting, and Auditing Clerks.","The occupations that can be reached by one or more related-occupation links starting at Data Entry Keyers are:
+
+1. Bookkeeping, Accounting, and Auditing Clerks
+2. Business Intelligence Analysts
+3. Secretaries and Administrative Assistants, Except Legal, Medical, and Executive
+4. Customer Service Representatives
+5. Market Research Analysts and Marketing Specialists
+6. Training and Development Specialists
+7. Computer User Support Specialists
+8. Human Resources Specialists",No / No,No / Yes,Yes / No,Reverses the directed query and asserts an unsupported reverse path.,Lists eight reachable targets and omits Software Developers.
+"CQ06 For a role, which core tasks involve data-processing capabilities and which skills support those tasks? Scope: Data Entry Keyers. Use the exact Data Processing category.","{""Compile, sort, and verify the accuracy of data before it is entered."": [""Spreadsheet Use""]}","Data Entry Keyers typically engage in core tasks that involve data-processing capabilities, such as:
+
+1. Data entry: Inputting data from various sources into databases, spreadsheets, or other systems.
+2. Data validation: Ensuring the accuracy and completeness of the data by checking for errors or inconsistencies.
+3. Data cleaning: Removing duplicates, correcting errors, and formatting data to meet specific standards.
+4. Data analysis: Using software tools to analyze data sets, identify trends, and generate reports.
+
+The skills that support these tasks include:
+
+1. Typing speed: High typing speed is crucial for efficiently entering large amounts of data.
+2. Keyboard proficiency: Proficiency in using specific keyboard shortcuts and techniques for data entry.
+3. Attention to detail: Ability to spot and correct errors quickly.
+4. Basic knowledge of data management software: Familiarity with tools like Microsoft Excel, Access, or other database management systems.","For the role of Data Entry Keyers, the core tasks that involve data-processing capabilities are:
+
+1. Compile, sort, and verify the accuracy of data before it is entered.
+
+The skills that support these tasks are:
+
+- Spreadsheet Use",No / Yes,No / Yes,Yes / No,Lists generic duties and skills outside the exact Data Processing category and misses the verified pair.,Gives the exact task and Spreadsheet Use.
+CQ07 Which occupation-to-task membership links are inferred from hasCoreTask subproperty semantics? Scope: Data Entry Keyers.,"[""43-9021.00-01"", ""43-9021.00-02"", ""43-9021.00-03"", ""43-9021.00-04"", ""43-9021.00-05""]","The hasCoreTask subproperty is inferred to link occupations to tasks within the JobShield KG. Specifically, for Data Entry Keyers, the hasCoreTask subproperty is inferred to connect them to the task of data entry.","The inferred occupation-to-task membership links from the hasCoreTask subproperty semantics for Data Entry Keyers are:
+
+1. task/43-9021.00/01: Compile, sort, and verify the accuracy of data before it is entered.
+2. task/43-9021.00/02: Compare data with source documents, or re-enter data in verification format to detect errors.
+3. task/43-9021.00/03: Store completed documents in appropriate locations.",No / No,No / Yes,Yes / Yes,Calls hasCoreTask inferred; the premises are explicit and the inferred property is hasTask.,Omits two inferred links and pairs the displayed IDs with the wrong task labels.
+CQ08 Which task-to-occupation links emerge from the inverse relationship? Scope: Data Entry Keyers.,"[""43-9021.00-01"", ""43-9021.00-02"", ""43-9021.00-03"", ""43-9021.00-04"", ""43-9021.00-05"", ""43-9021.00-06""]","The task-to-occupation links that emerge from the inverse relationship for Data Entry Keyers are:
+
+1. Data Entry Keyers -> Data Entry Clerks
+2. Data Entry Keyers -> Data Entry Operators","The task-to-occupation links that emerge from the inverse relationship are:
+
+- task/43-9021.00/01: Compile, sort, and verify the accuracy of data before it is entered.
+- task/43-9021.00/02: Compare data with source documents, or re-enter data in verification format to detect errors.
+- task/43-9021.00/03: Store completed documents in appropriate locations.
+
+These tasks are linked to the occupation ""Data Entry Keyers"" through the inverse relationship `js:hasCoreTask` and `js:hasTask owl:inverseOf js:taskOfOccupation`.",No / No,No / Yes,Yes / Yes,Invents two occupation-to-occupation links in place of inverse task ownership.,"Omits three tasks, mismatches task text and IDs, and suggests hasCoreTask is itself the inverse."
+CQ09 Which occupation skills can be inferred by chaining occupation tasks with task-skill links? Scope: Data Entry Keyers.,"[""Active Listening"", ""Data Accuracy"", ""Monitoring"", ""Reading Comprehension"", ""Spreadsheet Use"", ""Writing""]","Based on the provided information, the skills that can be inferred by chaining occupation tasks with task-skill links for Data Entry Keyers include:
+
+1. Typing speed
+2. Keyboard proficiency
+3. Basic computer knowledge
+4. Basic data entry knowledge
+5. Basic office procedures
+6. Basic communication skills
+7. Basic problem-solving skills
+8. Basic time management skills
+9. Basic customer service skills
+10. Basic data entry software knowledge
+11. Basic data entry software proficiency
+12. Basic data entry software training
+13. Basic data entry software skills
+14. Basic data entry software knowledge
+15. Basic data entry software proficiency
+16. Basic data entry software training
+17. Basic data entry software skills
+18. Basic data entry software knowledge
+19. Basic data entry software proficiency
+20. Basic data entry software training
+21. Basic data entry software skills
+22. Basic data entry software knowledge
+23. Basic data entry software proficiency
+24. Basic data entry software training
+25. Basic data entry software skills
+26. Basic data entry software knowledge
+27. Basic data entry software proficiency
+28. Basic data entry software training
+29. Basic data entry software skills
+30. Basic data entry software knowledge
+31. Basic data entry software proficiency
+32. Basic data entry software training
+33. Basic data entry software skills
+34. Basic data entry software knowledge
+35. Basic data entry software proficiency
+36. Basic data entry software training
+37. Basic data entry software skills
+38. Basic data entry software knowledge
+39. Basic data entry software proficiency
+40. Basic data entry software training
+41. Basic data entry software skills
+42. Basic data entry software knowledge
+43. Basic data entry software proficiency
+44. Basic data entry software training
+45. Basic data entry software skills
+46. Basic data entry software knowledge
+47. Basic data entry software proficiency
+48. Basic data entry software training
+49. Basic data entry software skills
+50. Basic data entry software knowledge
+51. Basic data entry software proficiency
+52. Basic data entry software training
+53. Basic data entry software skills
+54. Basic data entry software knowledge
+55. Basic data entry software proficiency
+56. Basic data entry software training
+57. Basic data entry software skills
+58. Basic data entry software knowledge
+59. Basic data entry software proficiency
+60. Basic data entry software training
+61. Basic data entry software skills
+62. Basic data entry software knowledge
+63. Basic data entry software proficiency
+64. Basic data entry software training
+65. Basic data entry software skills
+66. Basic data entry software knowledge
+67. Basic data entry software proficiency
+68. Basic data entry software training
+69. Basic data entry software skills
+70. Basic data entry software knowledge
+71. Basic data entry","Based on the provided graph records, the skills that can be inferred by chaining occupation tasks with task-skill links for Data Entry Keyers are:
+
+1. Active Listening
+2. Data Accuracy
+3. Monitoring
+4. Reading Comprehension
+5. Spreadsheet Use
+6. Writing",No / Yes,No / Yes,Yes / No,Lists unsupported generic skills repeatedly; generation reached the token budget.,Returns all six task-derived skills.
+CQ12 Which skills are required by Business Intelligence Analysts but not by Data Entry Keyers?,"[""Critical Thinking"", ""Data Analysis"", ""Data Visualization"", ""Mathematics"", ""Programming"", ""SQL"", ""Statistical Reasoning""]","Skills required by Business Intelligence Analysts but not by Data Entry Keyers include:
+
+1. Data analysis
+2. Database management
+3. Query writing
+4. Data visualization
+5. Statistical analysis
+6. Data mining
+7. Data modeling
+8. Data warehousing
+9. Data cleansing
+10. Data integration
+
+These skills are typically more advanced and specialized compared to the basic tasks involved in data entry.","Business Intelligence Analysts require Critical Thinking, Data Analysis, Data Visualization, Mathematics, Programming, SQL, and Statistical Reasoning. Data Entry Keyers do not require Critical Thinking, Data Analysis, Data Visualization, Mathematics, Programming, SQL, or Statistical Reasoning.",No / Yes,No / Yes,Yes / No,"Some relevant skills appear, but multiple missing or extra terms make the set incorrect.",Returns the exact seven target-only requirements.

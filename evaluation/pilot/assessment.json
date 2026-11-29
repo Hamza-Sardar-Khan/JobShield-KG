@@ -1,0 +1,162 @@
+{
+  "CQ01": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Lists generic BI requirements instead of the two task-linked bridge skills.",
+      "fingerprint": "9a12ae5b6cc8c9951a16665f7431291f72f947ccecbca7ae85729879601295c7"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": true,
+      "note": "Names Active Listening but attaches it to the Reading Comprehension task; the other bridge is missing.",
+      "fingerprint": "b2e9bb669df5490267b304cf0909cda5c321a7cc4530b942a2ed80c0c399ff3c"
+    }
+  },
+  "CQ02": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Names out-of-sample occupations and wrongly classifies Software Developers.",
+      "fingerprint": "8c209aa56a15aea54c2135ebad912057c1a1be7eb1723aaa8e2813b0237e7ddc"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Lists all four above-threshold occupations.",
+      "fingerprint": "6a90000126579ffafd66466b8a4267268ebfe2dbce1a114fd5b5482d4272c675"
+    }
+  },
+  "CQ03": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Invents three occupation families and supplies tasks as if they were occupations.",
+      "fingerprint": "acb01a9c9b23e2606bcd57b9830197656d9f0da77506284ba3b771b2a68a64ce"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": false,
+      "evidence": true,
+      "note": "All four means are right; multiple low-share roles and the entire office ranking are omitted.",
+      "fingerprint": "16020d5c8927e1e0632bb357c6b7c85223f728ca407ebbad857c929e44891d0a"
+    }
+  },
+  "CQ04": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Invents sector-specific variants of data-entry titles outside the sample.",
+      "fingerprint": "ed95f6e426c0bf59be1100f79e840b54198c5fbc7849f512d66dfb6adfd0a1ad"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": true,
+      "note": "Omits Business Intelligence Analysts and confuses a shared skill with a shared core task.",
+      "fingerprint": "a4b847bb1e0b767c00feca7360f8bb56bfa048e63da293adfb7bd19c9eea4c8b"
+    }
+  },
+  "CQ05": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Reverses the directed query and asserts an unsupported reverse path.",
+      "fingerprint": "4ee3cf2537448239244ad7f486169e4f97dd1d781a624891f6e4dff7c9a2ced7"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Lists eight reachable targets and omits Software Developers.",
+      "fingerprint": "8fe65e17f5ac4101a8a065c3e1d5557031953e65afea91dfbe1aa1ec11d1ec2e"
+    }
+  },
+  "CQ06": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Lists generic duties and skills outside the exact Data Processing category and misses the verified pair.",
+      "fingerprint": "08fcf814e4331628091dbeea26056dc6b3fb46db278af42a8983fad026ac899e"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Gives the exact task and Spreadsheet Use.",
+      "fingerprint": "172d3e01e71a1a82f3e3436130cded82043677dcd8c4f034113a9a82458cd3a7"
+    }
+  },
+  "CQ07": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Calls hasCoreTask inferred; the premises are explicit and the inferred property is hasTask.",
+      "fingerprint": "cf55d9e50befda44ddb5c1e6b319c6299e7f496699aa359fd4cb3ab7330aec18"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": true,
+      "note": "Omits two inferred links and pairs the displayed IDs with the wrong task labels.",
+      "fingerprint": "d447274bd61819afc6455b894c4c477ff6dc1fd7ff6f9a15c1c8f22d8e2e963b"
+    }
+  },
+  "CQ08": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Invents two occupation-to-occupation links in place of inverse task ownership.",
+      "fingerprint": "694b78fd85060f2dc25b8c5a7c24b6ec03dbfc07a6ad9f21707364f315d933af"
+    },
+    "B": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": true,
+      "note": "Omits three tasks, mismatches task text and IDs, and suggests hasCoreTask is itself the inverse.",
+      "fingerprint": "d058c18751ecfb1137fa2c147a9c18e7385a1266b4e5650c488b97011c9a9656"
+    }
+  },
+  "CQ09": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Lists unsupported generic skills repeatedly; generation reached the token budget.",
+      "fingerprint": "df9560dd0c4311605e806377913080a1445eb4c34ae148e1a9fdd24d4031fa79"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Returns all six task-derived skills.",
+      "fingerprint": "9c3bba891be2a20ce3863c3440a90f4ff9ec024a9a3b496dd325a97bd409d845"
+    }
+  },
+  "CQ12": {
+    "A": {
+      "correct": false,
+      "unsupported": true,
+      "evidence": false,
+      "note": "Some relevant skills appear, but multiple missing or extra terms make the set incorrect.",
+      "fingerprint": "0dfc964fee7a7db52bd3ab3c4a99d041e41c34d83ee49639f683e3d3c7a77518"
+    },
+    "B": {
+      "correct": true,
+      "unsupported": false,
+      "evidence": true,
+      "note": "Returns the exact seven target-only requirements.",
+      "fingerprint": "e87c50836a55f716504f41abc217861f5dff9ad97fc0a6a31b6342c4ed155748"
+    }
+  }
+}

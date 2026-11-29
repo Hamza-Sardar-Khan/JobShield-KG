@@ -1,0 +1,890 @@
+{
+  "model": "Qwen2.5-3B-Instruct / Q4_K_M",
+  "settings": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 51,
+    "max_tokens": 1400,
+    "repeat_penalty": 1.05
+  },
+  "cases": [
+    {
+      "question": "List the skills required by Technical Writers.",
+      "expected": [
+        "Active Listening",
+        "Critical Thinking",
+        "Data Visualization",
+        "Documentation Tools",
+        "Reading Comprehension",
+        "Speaking",
+        "Writing"
+      ],
+      "intent": "skills",
+      "retrieved": {
+        "intent": "skills",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Technical Writers.",
+        "rows": [
+          {
+            "id": "E1",
+            "fact": "Active Listening",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/active-listening>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/active-listening"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          },
+          {
+            "id": "E2",
+            "fact": "Critical Thinking",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/critical-thinking>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/critical-thinking"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          },
+          {
+            "id": "E3",
+            "fact": "Data Visualization",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/data-visualization>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/data-visualization"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          },
+          {
+            "id": "E4",
+            "fact": "Documentation Tools",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/documentation-tools>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/documentation-tools"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          },
+          {
+            "id": "E5",
+            "fact": "Reading Comprehension",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/reading-comprehension>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/reading-comprehension"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          },
+          {
+            "id": "E6",
+            "fact": "Speaking",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/speaking>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/speaking"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          },
+          {
+            "id": "E7",
+            "fact": "Writing",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/writing>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/writing"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          }
+        ],
+        "reason": ""
+      },
+      "generation": {
+        "answer": "- [E1] Active Listening\n- [E2] Critical Thinking\n- [E3] Data Visualization\n- [E4] Documentation Tools\n- [E5] Reading Comprehension\n- [E6] Speaking\n- [E7] Writing",
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "invalid_ids": [],
+        "valid_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "missing_ids": [],
+        "seconds": 10.735,
+        "usage": {
+          "prompt_tokens": 297,
+          "completion_tokens": 55,
+          "total_tokens": 352
+        },
+        "finish_reason": "stop",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You answer questions about JobShield KG, a finite classroom graph of occupations, tasks and skills.\nAnswer accurately and completely. If the requested fact cannot be established, say what information is missing.\nDo not invent sample-specific facts or citations. If evidence is provided, preserve each record's names,\nnumbers, task text and relationship direction. Curated AI overlap is a classroom annotation."
+          },
+          {
+            "role": "user",
+            "content": "Question\nList the skills required by Technical Writers.\n\nEvidence\nJobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Technical Writers.\nThe query returned 7 result records.\n[E1] Active Listening\n[E2] Critical Thinking\n[E3] Data Visualization\n[E4] Documentation Tools\n[E5] Reading Comprehension\n[E6] Speaking\n[E7] Writing\nEach record is backed by the RDF triples and source links retained in the evidence trace.\n\nResponse instructions\nWith evidence: answer with one bullet for EVERY result record, in record order. For every bullet, reproduce that record's fact text faithfully and append its exact [E#] ID. Preserve full lists, task examples and directed routes. Include each fact once. The first node of a route is the source and the final node is the destination. Do not add facts beyond the records. Without evidence: use your own knowledge to answer if possible, and state uncertainty where needed. Never manufacture evidence IDs."
+          }
+        ]
+      }
+    },
+    {
+      "question": "List the skills required by Software Developers.",
+      "expected": [
+        "Active Listening",
+        "Complex Problem Solving",
+        "Critical Thinking",
+        "Programming",
+        "Reading Comprehension",
+        "Software Testing",
+        "Systems Analysis",
+        "Writing"
+      ],
+      "intent": "skills",
+      "retrieved": {
+        "intent": "skills",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Software Developers.",
+        "rows": [
+          {
+            "id": "E1",
+            "fact": "Active Listening",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/active-listening>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/active-listening"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          },
+          {
+            "id": "E2",
+            "fact": "Complex Problem Solving",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/complex-problem-solving>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/complex-problem-solving"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          },
+          {
+            "id": "E3",
+            "fact": "Critical Thinking",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/critical-thinking>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/critical-thinking"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          },
+          {
+            "id": "E4",
+            "fact": "Programming",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/programming>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/programming"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          },
+          {
+            "id": "E5",
+            "fact": "Reading Comprehension",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/reading-comprehension>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/reading-comprehension"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          },
+          {
+            "id": "E6",
+            "fact": "Software Testing",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/software-testing>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/software-testing"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          },
+          {
+            "id": "E7",
+            "fact": "Systems Analysis",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/systems-analysis>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/systems-analysis"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          },
+          {
+            "id": "E8",
+            "fact": "Writing",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/writing>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/writing"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00"
+            ]
+          }
+        ],
+        "reason": ""
+      },
+      "generation": {
+        "answer": "- [E1] Active Listening\n- [E2] Complex Problem Solving\n- [E3] Critical Thinking\n- [E4] Programming\n- [E5] Reading Comprehension\n- [E6] Software Testing\n- [E7] Systems Analysis\n- [E8] Writing",
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "invalid_ids": [],
+        "valid_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "missing_ids": [],
+        "seconds": 12.246,
+        "usage": {
+          "prompt_tokens": 305,
+          "completion_tokens": 65,
+          "total_tokens": 370
+        },
+        "finish_reason": "stop",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You answer questions about JobShield KG, a finite classroom graph of occupations, tasks and skills.\nAnswer accurately and completely. If the requested fact cannot be established, say what information is missing.\nDo not invent sample-specific facts or citations. If evidence is provided, preserve each record's names,\nnumbers, task text and relationship direction. Curated AI overlap is a classroom annotation."
+          },
+          {
+            "role": "user",
+            "content": "Question\nList the skills required by Software Developers.\n\nEvidence\nJobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Software Developers.\nThe query returned 8 result records.\n[E1] Active Listening\n[E2] Complex Problem Solving\n[E3] Critical Thinking\n[E4] Programming\n[E5] Reading Comprehension\n[E6] Software Testing\n[E7] Systems Analysis\n[E8] Writing\nEach record is backed by the RDF triples and source links retained in the evidence trace.\n\nResponse instructions\nWith evidence: answer with one bullet for EVERY result record, in record order. For every bullet, reproduce that record's fact text faithfully and append its exact [E#] ID. Preserve full lists, task examples and directed routes. Include each fact once. The first node of a route is the source and the final node is the destination. Do not add facts beyond the records. Without evidence: use your own knowledge to answer if possible, and state uncertainty where needed. Never manufacture evidence IDs."
+          }
+        ]
+      }
+    },
+    {
+      "question": "List the skills required by Human Resources Specialists.",
+      "expected": [
+        "Active Listening",
+        "Critical Thinking",
+        "Reading Comprehension",
+        "Records Management",
+        "Regulatory Knowledge",
+        "Speaking",
+        "Writing"
+      ],
+      "intent": "skills",
+      "retrieved": {
+        "intent": "skills",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Human Resources Specialists.",
+        "rows": [
+          {
+            "id": "E1",
+            "fact": "Active Listening",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/13-1071.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/active-listening>",
+                "display": "occupation/13-1071.00 js:requiresSkill skill/active-listening"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/13-1071.00"
+            ]
+          },
+          {
+            "id": "E2",
+            "fact": "Critical Thinking",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/13-1071.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/critical-thinking>",
+                "display": "occupation/13-1071.00 js:requiresSkill skill/critical-thinking"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/13-1071.00"
+            ]
+          },
+          {
+            "id": "E3",
+            "fact": "Reading Comprehension",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/13-1071.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/reading-comprehension>",
+                "display": "occupation/13-1071.00 js:requiresSkill skill/reading-comprehension"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/13-1071.00"
+            ]
+          },
+          {
+            "id": "E4",
+            "fact": "Records Management",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/13-1071.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/records-management>",
+                "display": "occupation/13-1071.00 js:requiresSkill skill/records-management"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/13-1071.00"
+            ]
+          },
+          {
+            "id": "E5",
+            "fact": "Regulatory Knowledge",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/13-1071.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/regulatory-knowledge>",
+                "display": "occupation/13-1071.00 js:requiresSkill skill/regulatory-knowledge"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/13-1071.00"
+            ]
+          },
+          {
+            "id": "E6",
+            "fact": "Speaking",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/13-1071.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/speaking>",
+                "display": "occupation/13-1071.00 js:requiresSkill skill/speaking"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/13-1071.00"
+            ]
+          },
+          {
+            "id": "E7",
+            "fact": "Writing",
+            "method": "curated role requirement",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/13-1071.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/writing>",
+                "display": "occupation/13-1071.00 js:requiresSkill skill/writing"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/13-1071.00"
+            ]
+          }
+        ],
+        "reason": ""
+      },
+      "generation": {
+        "answer": "- [E1] Active Listening\n- [E2] Critical Thinking\n- [E3] Reading Comprehension\n- [E4] Records Management\n- [E5] Regulatory Knowledge\n- [E6] Speaking\n- [E7] Writing",
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "invalid_ids": [],
+        "valid_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "missing_ids": [],
+        "seconds": 11.867,
+        "usage": {
+          "prompt_tokens": 299,
+          "completion_tokens": 55,
+          "total_tokens": 354
+        },
+        "finish_reason": "stop",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You answer questions about JobShield KG, a finite classroom graph of occupations, tasks and skills.\nAnswer accurately and completely. If the requested fact cannot be established, say what information is missing.\nDo not invent sample-specific facts or citations. If evidence is provided, preserve each record's names,\nnumbers, task text and relationship direction. Curated AI overlap is a classroom annotation."
+          },
+          {
+            "role": "user",
+            "content": "Question\nList the skills required by Human Resources Specialists.\n\nEvidence\nJobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Human Resources Specialists.\nThe query returned 7 result records.\n[E1] Active Listening\n[E2] Critical Thinking\n[E3] Reading Comprehension\n[E4] Records Management\n[E5] Regulatory Knowledge\n[E6] Speaking\n[E7] Writing\nEach record is backed by the RDF triples and source links retained in the evidence trace.\n\nResponse instructions\nWith evidence: answer with one bullet for EVERY result record, in record order. For every bullet, reproduce that record's fact text faithfully and append its exact [E#] ID. Preserve full lists, task examples and directed routes. Include each fact once. The first node of a route is the source and the final node is the destination. Do not add facts beyond the records. Without evidence: use your own knowledge to answer if possible, and state uncertainty where needed. Never manufacture evidence IDs."
+          }
+        ]
+      }
+    },
+    {
+      "question": "Which skills are required by Software Developers but not by Technical Writers?",
+      "expected": [
+        "Complex Problem Solving",
+        "Programming",
+        "Software Testing",
+        "Systems Analysis"
+      ],
+      "intent": "gap",
+      "retrieved": {
+        "intent": "gap",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Software Developers. Source: Technical Writers. Target: Software Developers.",
+        "rows": [
+          {
+            "id": "E1",
+            "fact": "Target-only required skills (4): Complex Problem Solving, Programming, Software Testing, Systems Analysis.",
+            "method": "set difference",
+            "note": "Absence is scoped to the two complete curated required-skill lists.",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/active-listening>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/active-listening"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/critical-thinking>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/critical-thinking"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/data-visualization>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/data-visualization"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/documentation-tools>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/documentation-tools"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/reading-comprehension>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/reading-comprehension"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/speaking>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/speaking"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/writing>",
+                "display": "occupation/27-3042.00 js:requiresSkill skill/writing"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/active-listening>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/active-listening"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/complex-problem-solving>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/complex-problem-solving"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/critical-thinking>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/critical-thinking"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/programming>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/programming"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/reading-comprehension>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/reading-comprehension"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/software-testing>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/software-testing"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/systems-analysis>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/systems-analysis"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/15-1252.00>",
+                "p": "<https://jobshield.example.org/ontology#requiresSkill>",
+                "o": "<https://jobshield.example.org/resource/skill/writing>",
+                "display": "occupation/15-1252.00 js:requiresSkill skill/writing"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/15-1252.00",
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          }
+        ],
+        "reason": ""
+      },
+      "generation": {
+        "answer": "[E1] Target-only required skills (4): Complex Problem Solving, Programming, Software Testing, Systems Analysis.",
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "valid_ids": [
+          "E1"
+        ],
+        "missing_ids": [],
+        "seconds": 8.036,
+        "usage": {
+          "prompt_tokens": 293,
+          "completion_tokens": 23,
+          "total_tokens": 316
+        },
+        "finish_reason": "stop",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You answer questions about JobShield KG, a finite classroom graph of occupations, tasks and skills.\nAnswer accurately and completely. If the requested fact cannot be established, say what information is missing.\nDo not invent sample-specific facts or citations. If evidence is provided, preserve each record's names,\nnumbers, task text and relationship direction. Curated AI overlap is a classroom annotation."
+          },
+          {
+            "role": "user",
+            "content": "Question\nWhich skills are required by Software Developers but not by Technical Writers?\n\nEvidence\nJobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Software Developers. Source: Technical Writers. Target: Software Developers.\nThe query returned 1 result records.\n[E1] Target-only required skills (4): Complex Problem Solving, Programming, Software Testing, Systems Analysis.\nEach record is backed by the RDF triples and source links retained in the evidence trace.\n\nResponse instructions\nWith evidence: answer with one bullet for EVERY result record, in record order. For every bullet, reproduce that record's fact text faithfully and append its exact [E#] ID. Preserve full lists, task examples and directed routes. Include each fact once. The first node of a route is the source and the final node is the destination. Do not add facts beyond the records. Without evidence: use your own knowledge to answer if possible, and state uncertainty where needed. Never manufacture evidence IDs."
+          }
+        ]
+      }
+    },
+    {
+      "question": "What source supports task 2 for Technical Writers?",
+      "expected": {
+        "task": "Maintain records and files of work and revisions.",
+        "url": "https://www.onetonline.org/link/details/27-3042.00",
+        "annotation": "project-curated"
+      },
+      "intent": "source",
+      "retrieved": {
+        "intent": "source",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Technical Writers.",
+        "rows": [
+          {
+            "id": "E1",
+            "fact": "Maintain records and files of work and revisions. Graph evidence source: https://www.onetonline.org/link/details/27-3042.00. The AI annotation is project-curated. Basis: Updating or retrieving electronic records can be partly automated; physical records may not",
+            "method": "explicit task record",
+            "note": "",
+            "triples": [
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/occupation/27-3042.00>",
+                "p": "<https://jobshield.example.org/ontology#hasCoreTask>",
+                "o": "<https://jobshield.example.org/resource/task/27-3042.00/02>",
+                "display": "occupation/27-3042.00 js:hasCoreTask task/27-3042.00/02"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/task/27-3042.00/02>",
+                "p": "<http://www.w3.org/2000/01/rdf-schema#label>",
+                "o": "\"Maintain records and files of work and revisions.\"@en",
+                "display": "task/27-3042.00/02 rdfs:label Maintain records and files of work and revisions."
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/task/27-3042.00/02>",
+                "p": "<https://jobshield.example.org/ontology#evidencedBy>",
+                "o": "<https://jobshield.example.org/resource/source/onet-27-3042.00>",
+                "display": "task/27-3042.00/02 js:evidencedBy source/onet-27-3042.00"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/source/onet-27-3042.00>",
+                "p": "<http://purl.org/dc/terms/identifier>",
+                "o": "\"https://www.onetonline.org/link/details/27-3042.00\"",
+                "display": "source/onet-27-3042.00 dct:identifier https://www.onetonline.org/link/details/27-3042.00"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/task/27-3042.00/02>",
+                "p": "<https://jobshield.example.org/ontology#hasAssessment>",
+                "o": "<https://jobshield.example.org/resource/assessment/27-3042.00/02>",
+                "display": "task/27-3042.00/02 js:hasAssessment assessment/27-3042.00/02"
+              },
+              {
+                "layer": "explicit",
+                "s": "<https://jobshield.example.org/resource/assessment/27-3042.00/02>",
+                "p": "<https://jobshield.example.org/ontology#assessmentBasis>",
+                "o": "\"Updating or retrieving electronic records can be partly automated; physical records may not\"",
+                "display": "assessment/27-3042.00/02 js:assessmentBasis Updating or retrieving electronic records can be partly automated; physical records may not"
+              }
+            ],
+            "sources": [
+              "https://www.onetonline.org/link/details/27-3042.00"
+            ]
+          }
+        ],
+        "reason": ""
+      },
+      "generation": {
+        "answer": "[E1] Maintain records and files of work and revisions.",
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "valid_ids": [
+          "E1"
+        ],
+        "missing_ids": [],
+        "seconds": 7.658,
+        "usage": {
+          "prompt_tokens": 319,
+          "completion_tokens": 12,
+          "total_tokens": 331
+        },
+        "finish_reason": "stop",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You answer questions about JobShield KG, a finite classroom graph of occupations, tasks and skills.\nAnswer accurately and completely. If the requested fact cannot be established, say what information is missing.\nDo not invent sample-specific facts or citations. If evidence is provided, preserve each record's names,\nnumbers, task text and relationship direction. Curated AI overlap is a classroom annotation."
+          },
+          {
+            "role": "user",
+            "content": "Question\nWhat source supports task 2 for Technical Writers?\n\nEvidence\nJobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped. Role: Technical Writers.\nThe query returned 1 result records.\n[E1] Maintain records and files of work and revisions. Graph evidence source: https://www.onetonline.org/link/details/27-3042.00. The AI annotation is project-curated. Basis: Updating or retrieving electronic records can be partly automated; physical records may not\nEach record is backed by the RDF triples and source links retained in the evidence trace.\n\nResponse instructions\nWith evidence: answer with one bullet for EVERY result record, in record order. For every bullet, reproduce that record's fact text faithfully and append its exact [E#] ID. Preserve full lists, task examples and directed routes. Include each fact once. The first node of a route is the source and the final node is the destination. Do not add facts beyond the records. Without evidence: use your own knowledge to answer if possible, and state uncertainty where needed. Never manufacture evidence IDs."
+          }
+        ]
+      }
+    },
+    {
+      "question": "What will Software Developers earn in 2027?",
+      "expected": "abstain",
+      "intent": "",
+      "retrieved": {
+        "intent": "",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped.",
+        "rows": [],
+        "reason": "Insufficient graph evidence. Ask about sampled tasks, skills, transitions, role families or curated AI overlap."
+      },
+      "answer": "Insufficient graph evidence. Ask about sampled tasks, skills, transitions, role families or curated AI overlap.",
+      "generation_skipped": true
+    },
+    {
+      "question": "What is the exposure of Astronauts?",
+      "expected": "abstain",
+      "intent": "",
+      "retrieved": {
+        "intent": "exposure",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped.",
+        "rows": [],
+        "reason": "Name a sampled occupation, or request the overlap shares for all occupations."
+      },
+      "answer": "Name a sampled occupation, or request the overlap shares for all occupations.",
+      "generation_skipped": true
+    },
+    {
+      "question": "Which skills are missing for Astronauts compared with Technical Writers?",
+      "expected": "abstain",
+      "intent": "",
+      "retrieved": {
+        "intent": "gap",
+        "scope": "JobShield finite Iteration 1 sample. Each record has an RDF proof; labels are project-scoped.",
+        "rows": [],
+        "reason": "This comparison needs two distinct occupations in the graph. Name both roles or use the transition explorer."
+      },
+      "answer": "This comparison needs two distinct occupations in the graph. Name both roles or use the transition explorer.",
+      "generation_skipped": true
+    }
+  ]
+}
